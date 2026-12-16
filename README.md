@@ -63,6 +63,10 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 
 ## Changelog
 
+- v1.1 Styles
+   - Changed the styles of the menu animations and transitions.
+   - Added buttons to change from list to squares and compact
+
 - v1.0 Interactive Map & Full Documentation
    - Added the embedded Interactive Map of Hallownest in the Map view with source switcher (ScriptersWar & Hollow Knight Wiki) and fullscreen link.
    - Updated README.md with full feature documentation, 112% calculation breakdown, and changelog.
