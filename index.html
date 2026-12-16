@@ -55,6 +55,9 @@
           <button class="nav-item" data-view="abilities">
             <span class="nav-icon">↑</span> Abilities & Spells
           </button>
+          <button class="nav-item" data-view="dreams-trials">
+            <span class="nav-icon">✦</span> Dreams & Trials
+          </button>
           <button class="nav-item" data-view="map">
             <span class="nav-icon">◎</span> Map
           </button>
@@ -122,9 +125,9 @@
 
         <section class="view" id="view-charms">
           <h2 class="view-title">Charms</h2>
-          <p class="view-desc">Collect all charms that count toward 112%.</p>
+          <p class="view-desc">Collect all 40 charms. Use the Wiki button on any charm to see exactly where to find it.</p>
           <div class="item-list" id="charms-list">
-            <p class="coming-soon">Charm checklist coming next…</p>
+            <p class="coming-soon">Loading charms…</p>
           </div>
         </section>
 
@@ -144,11 +147,40 @@
           </div>
         </section>
 
+        <section class="view" id="view-dreams-trials">
+          <h2 class="view-title">Dreams & Trials</h2>
+          <p class="view-desc">Dreamers, Warrior Dreams, DLC bosses, Colosseum trials, and Godhome Pantheons.</p>
+          <div class="item-list" id="dreams-trials-list">
+            <p class="coming-soon">Loading Dreams & Trials…</p>
+          </div>
+        </section>
+
         <section class="view" id="view-map">
-          <h2 class="view-title">Map</h2>
-          <p class="view-desc">Interactive map of Hallownest (coming soon).</p>
-          <div class="map-placeholder">
-            <p>Map view will be added later.</p>
+          <div class="map-header">
+            <div>
+              <h2 class="view-title">Interactive Map of Hallownest</h2>
+              <p class="view-desc">Toggle markers for Grubs, Mask Shards, Charms, Bosses, and Whispering Roots.</p>
+            </div>
+            <div class="map-controls">
+              <div class="filter-group">
+                <span class="filter-label">Map Source:</span>
+                <button class="filter-btn active" data-map-src="https://scripterswar.com/hollowknight/map">ScriptersWar Map</button>
+                <button class="filter-btn" data-map-src="https://hollowknight.wiki/w/Map:Hallownest">Hollow Knight Wiki Map</button>
+              </div>
+              <a class="wiki-btn" id="map-external-link" href="https://scripterswar.com/hollowknight/map" target="_blank" rel="noopener noreferrer">
+                Open Fullscreen ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="map-container">
+            <iframe
+              id="hallownest-map-frame"
+              src="https://scripterswar.com/hollowknight/map"
+              title="Interactive Map of Hallownest"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
           </div>
         </section>
 
