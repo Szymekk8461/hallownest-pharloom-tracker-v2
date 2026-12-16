@@ -1,0 +1,226 @@
+[
+  {
+    "id": "dreamer_lurien",
+    "name": "Lurien the Watcher",
+    "type": "Dreamer",
+    "location": "Top of Watcher's Spire in City of Tears (guarded by Watcher Knights).",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "👁️",
+    "wiki": "https://hollowknight.wiki/w/Lurien_the_Watcher"
+  },
+  {
+    "id": "dreamer_monomon",
+    "name": "Monomon the Teacher",
+    "type": "Dreamer",
+    "location": "Teacher's Archives in Fog Canyon (guarded by Uumuu).",
+    "area": "Fog Canyon",
+    "countsFor112": true,
+    "icon": "🪼",
+    "wiki": "https://hollowknight.wiki/w/Monomon_the_Teacher"
+  },
+  {
+    "id": "dreamer_herrah",
+    "name": "Herrah the Beast",
+    "type": "Dreamer",
+    "location": "Deep inside Beast's Den in Distant Village.",
+    "area": "Deepnest",
+    "countsFor112": true,
+    "icon": "🕷️",
+    "wiki": "https://hollowknight.wiki/w/Herrah_the_Beast"
+  },
+
+  {
+    "id": "warrior_xero",
+    "name": "Xero (Warrior Dream)",
+    "type": "Warrior Dream",
+    "location": "Warrior's Grave in Resting Grounds (100 Essence).",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "icon": "⚔️",
+    "wiki": "https://hollowknight.wiki/w/Xero"
+  },
+  {
+    "id": "warrior_gorb",
+    "name": "Gorb (Warrior Dream)",
+    "type": "Warrior Dream",
+    "location": "Warrior's Grave at the summit of Howling Cliffs (100 Essence).",
+    "area": "Howling Cliffs",
+    "countsFor112": true,
+    "icon": "🧠",
+    "wiki": "https://hollowknight.wiki/w/Gorb"
+  },
+  {
+    "id": "warrior_elder_hu",
+    "name": "Elder Hu (Warrior Dream)",
+    "type": "Warrior Dream",
+    "location": "Warrior's Grave in eastern Fungal Wastes (100 Essence).",
+    "area": "Fungal Wastes",
+    "countsFor112": true,
+    "icon": "⭕",
+    "wiki": "https://hollowknight.wiki/w/Elder_Hu"
+  },
+  {
+    "id": "warrior_marmu",
+    "name": "Marmu (Warrior Dream)",
+    "type": "Warrior Dream",
+    "location": "Warrior's Grave near the Stag Station in Queen's Gardens (150 Essence).",
+    "area": "Queen's Gardens",
+    "countsFor112": true,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Marmu"
+  },
+  {
+    "id": "warrior_no_eyes",
+    "name": "No Eyes (Warrior Dream)",
+    "type": "Warrior Dream",
+    "location": "Warrior's Grave inside Stone Sanctuary in Greenpath (200 Essence).",
+    "area": "Greenpath",
+    "countsFor112": true,
+    "icon": "👻",
+    "wiki": "https://hollowknight.wiki/w/No_Eyes"
+  },
+  {
+    "id": "warrior_galien",
+    "name": "Galien (Warrior Dream)",
+    "type": "Warrior Dream",
+    "location": "Warrior's Grave northwest of the Failed Tramway in Deepnest (200 Essence).",
+    "area": "Deepnest",
+    "countsFor112": true,
+    "icon": "🌀",
+    "wiki": "https://hollowknight.wiki/w/Galien"
+  },
+  {
+    "id": "warrior_markoth",
+    "name": "Markoth (Warrior Dream)",
+    "type": "Warrior Dream",
+    "location": "Warrior's Grave in eastern Kingdom's Edge; requires Shade Cloak (250 Essence).",
+    "area": "Kingdom's Edge",
+    "countsFor112": true,
+    "icon": "🛡️",
+    "wiki": "https://hollowknight.wiki/w/Markoth"
+  },
+
+  {
+    "id": "dlc_hive_knight",
+    "name": "Hive Knight",
+    "type": "DLC Boss",
+    "location": "Deep inside The Hive (Lifeblood DLC).",
+    "area": "The Hive",
+    "countsFor112": true,
+    "icon": "🐝",
+    "wiki": "https://hollowknight.wiki/w/Hive_Knight"
+  },
+  {
+    "id": "dlc_troupe_master_grimm",
+    "name": "Troupe Master Grimm",
+    "type": "DLC Boss",
+    "location": "Grimm Troupe tent in Dirtmouth after collecting the second set of flames.",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "🔥",
+    "wiki": "https://hollowknight.wiki/w/Troupe_Master_Grimm"
+  },
+  {
+    "id": "dlc_nightmare_king_grimm",
+    "name": "Nightmare King Grimm (or Banishment)",
+    "type": "DLC Boss",
+    "location": "Complete the Grimm Troupe ritual in Dirtmouth or banish the Troupe with Brumm.",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "🦇",
+    "wiki": "https://hollowknight.wiki/w/Nightmare_King_Grimm"
+  },
+  {
+    "id": "dlc_grey_prince_zote",
+    "name": "Grey Prince Zote",
+    "type": "DLC Boss",
+    "location": "Statue beneath Bretta's house in Dirtmouth (optional — not required for 112%).",
+    "area": "Dirtmouth",
+    "countsFor112": false,
+    "icon": "👑",
+    "wiki": "https://hollowknight.wiki/w/Grey_Prince_Zote"
+  },
+
+  {
+    "id": "trial_warrior",
+    "name": "Trial of the Warrior",
+    "type": "Colosseum Trial",
+    "location": "First trial in the Colosseum of Fools at the top of Kingdom's Edge (100 Geo entry).",
+    "area": "Colosseum of Fools",
+    "countsFor112": true,
+    "icon": "🥉",
+    "wiki": "https://hollowknight.wiki/w/Trial_of_the_Warrior"
+  },
+  {
+    "id": "trial_conqueror",
+    "name": "Trial of the Conqueror",
+    "type": "Colosseum Trial",
+    "location": "Second trial in the Colosseum of Fools (450 Geo entry).",
+    "area": "Colosseum of Fools",
+    "countsFor112": true,
+    "icon": "🥈",
+    "wiki": "https://hollowknight.wiki/w/Trial_of_the_Conqueror"
+  },
+  {
+    "id": "trial_fool",
+    "name": "Trial of the Fool",
+    "type": "Colosseum Trial",
+    "location": "Final trial in the Colosseum of Fools (800 Geo entry).",
+    "area": "Colosseum of Fools",
+    "countsFor112": true,
+    "icon": "🥇",
+    "wiki": "https://hollowknight.wiki/w/Trial_of_the_Fool"
+  },
+
+  {
+    "id": "pantheon_master",
+    "name": "Pantheon of the Master",
+    "type": "Pantheon",
+    "location": "First Pantheon in Godhome (Junk Pit in Royal Waterways; requires Simple Key).",
+    "area": "Godhome",
+    "countsFor112": true,
+    "icon": "🏛️",
+    "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Master"
+  },
+  {
+    "id": "pantheon_artist",
+    "name": "Pantheon of the Artist",
+    "type": "Pantheon",
+    "location": "Second Pantheon in Godhome.",
+    "area": "Godhome",
+    "countsFor112": true,
+    "icon": "🎨",
+    "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Artist"
+  },
+  {
+    "id": "pantheon_sage",
+    "name": "Pantheon of the Sage",
+    "type": "Pantheon",
+    "location": "Third Pantheon in Godhome.",
+    "area": "Godhome",
+    "countsFor112": true,
+    "icon": "⚔️",
+    "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Sage"
+  },
+  {
+    "id": "pantheon_knight",
+    "name": "Pantheon of the Knight",
+    "type": "Pantheon",
+    "location": "Fourth Pantheon in Godhome (unlocked after completing the first three Pantheons).",
+    "area": "Godhome",
+    "countsFor112": true,
+    "icon": "🖤",
+    "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Knight"
+  },
+  {
+    "id": "pantheon_hallownest",
+    "name": "Pantheon of Hallownest",
+    "type": "Pantheon",
+    "location": "Fifth Pantheon above Godhome (optional ultimate challenge — not required for 112%).",
+    "area": "Godhome",
+    "countsFor112": false,
+    "icon": "☀️",
+    "wiki": "https://hollowknight.wiki/w/Pantheon_of_Hallownest"
+  }
+]

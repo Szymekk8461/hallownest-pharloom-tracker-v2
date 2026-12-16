@@ -1,0 +1,288 @@
+[
+  {
+    "id": "mothwing_cloak",
+    "name": "Mothwing Cloak",
+    "type": "Movement Ability",
+    "location": "Defeat Hornet Protector in Greenpath (grants Dash).",
+    "area": "Greenpath",
+    "countsFor112": true,
+    "icon": "🪽",
+    "wiki": "https://hollowknight.wiki/w/Mothwing_Cloak"
+  },
+  {
+    "id": "mantis_claw",
+    "name": "Mantis Claw",
+    "type": "Movement Ability",
+    "location": "Found inside Mantis Village in Fungal Wastes (grants Wall Jump).",
+    "area": "Fungal Wastes",
+    "countsFor112": true,
+    "icon": "🪝",
+    "wiki": "https://hollowknight.wiki/w/Mantis_Claw"
+  },
+  {
+    "id": "crystal_heart",
+    "name": "Crystal Heart",
+    "type": "Movement Ability",
+    "location": "Eastern Crystal Peak inside an ancient mining golem (grants Super Dash).",
+    "area": "Crystal Peak",
+    "countsFor112": true,
+    "icon": "💎",
+    "wiki": "https://hollowknight.wiki/w/Crystal_Heart"
+  },
+  {
+    "id": "monarch_wings",
+    "name": "Monarch Wings",
+    "type": "Movement Ability",
+    "location": "West of the Broken Vessel arena in Ancient Basin (grants Double Jump).",
+    "area": "Ancient Basin",
+    "countsFor112": true,
+    "icon": "🦋",
+    "wiki": "https://hollowknight.wiki/w/Monarch_Wings"
+  },
+  {
+    "id": "ismas_tear",
+    "name": "Isma's Tear",
+    "type": "Movement Ability",
+    "location": "Deep inside Isma's Grove in southeastern Royal Waterways (grants Acid Immunity).",
+    "area": "Royal Waterways",
+    "countsFor112": true,
+    "icon": "💧",
+    "wiki": "https://hollowknight.wiki/w/Isma%27s_Tear"
+  },
+  {
+    "id": "shade_cloak",
+    "name": "Shade Cloak",
+    "type": "Movement Ability",
+    "location": "Submerge in the Void lighthouse basin at the far east of The Abyss (requires King's Brand).",
+    "area": "The Abyss",
+    "countsFor112": true,
+    "icon": "🌑",
+    "wiki": "https://hollowknight.wiki/w/Shade_Cloak"
+  },
+
+  {
+    "id": "vengeful_spirit",
+    "name": "Vengeful Spirit",
+    "type": "Spell",
+    "location": "Given by the Snail Shaman in Ancestral Mound after defeating the Elder Baldur.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": true,
+    "icon": "🔥",
+    "wiki": "https://hollowknight.wiki/w/Vengeful_Spirit"
+  },
+  {
+    "id": "desolate_dive",
+    "name": "Desolate Dive",
+    "type": "Spell",
+    "location": "Obtained upon defeating the Soul Master in Soul Sanctum.",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "☄️",
+    "wiki": "https://hollowknight.wiki/w/Desolate_Dive"
+  },
+  {
+    "id": "howling_wraiths",
+    "name": "Howling Wraiths",
+    "type": "Spell",
+    "location": "Found on a pedestal inside the Overgrown Mound in western Fog Canyon.",
+    "area": "Fog Canyon",
+    "countsFor112": true,
+    "icon": "🌪️",
+    "wiki": "https://hollowknight.wiki/w/Howling_Wraiths"
+  },
+
+  {
+    "id": "shade_soul",
+    "name": "Shade Soul",
+    "type": "Spell Upgrade",
+    "location": "Upgrades Vengeful Spirit. Found in Soul Sanctum behind the locked door (requires Elegant Key).",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "🟣",
+    "wiki": "https://hollowknight.wiki/w/Shade_Soul"
+  },
+  {
+    "id": "descending_dark",
+    "name": "Descending Dark",
+    "type": "Spell Upgrade",
+    "location": "Upgrades Desolate Dive. Found at the bottom of the Crystallized Mound in Crystal Peak.",
+    "area": "Crystal Peak",
+    "countsFor112": true,
+    "icon": "🔮",
+    "wiki": "https://hollowknight.wiki/w/Descending_Dark"
+  },
+  {
+    "id": "abyss_shriek",
+    "name": "Abyss Shriek",
+    "type": "Spell Upgrade",
+    "location": "Upgrades Howling Wraiths. Cast Howling Wraiths on the pedestal in southwestern The Abyss.",
+    "area": "The Abyss",
+    "countsFor112": true,
+    "icon": "👻",
+    "wiki": "https://hollowknight.wiki/w/Abyss_Shriek"
+  },
+
+  {
+    "id": "great_slash",
+    "name": "Great Slash",
+    "type": "Nail Art",
+    "location": "Taught by Nailmaster Sheo in his hut in western Greenpath.",
+    "area": "Greenpath",
+    "countsFor112": true,
+    "icon": "🗡️",
+    "wiki": "https://hollowknight.wiki/w/Great_Slash"
+  },
+  {
+    "id": "dash_slash",
+    "name": "Dash Slash",
+    "type": "Nail Art",
+    "location": "Taught by Nailmaster Oro in southeastern Kingdom's Edge for 800 Geo.",
+    "area": "Kingdom's Edge",
+    "countsFor112": true,
+    "icon": "⚡",
+    "wiki": "https://hollowknight.wiki/w/Dash_Slash"
+  },
+  {
+    "id": "cyclone_slash",
+    "name": "Cyclone Slash",
+    "type": "Nail Art",
+    "location": "Taught by Nailmaster Mato in his hut in Howling Cliffs.",
+    "area": "Howling Cliffs",
+    "countsFor112": true,
+    "icon": "🌀",
+    "wiki": "https://hollowknight.wiki/w/Cyclone_Slash"
+  },
+
+  {
+    "id": "sharpened_nail",
+    "name": "Sharpened Nail (Upgrade 1)",
+    "type": "Nail Upgrade",
+    "location": "Forged by the Nailsmith in southwestern City of Tears for 250 Geo.",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "⚔️",
+    "wiki": "https://hollowknight.wiki/w/Nail#Upgrades"
+  },
+  {
+    "id": "channelled_nail",
+    "name": "Channelled Nail (Upgrade 2)",
+    "type": "Nail Upgrade",
+    "location": "Forged by the Nailsmith for 800 Geo + 1 Pale Ore.",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "⚔️",
+    "wiki": "https://hollowknight.wiki/w/Nail#Upgrades"
+  },
+  {
+    "id": "coiled_nail",
+    "name": "Coiled Nail (Upgrade 3)",
+    "type": "Nail Upgrade",
+    "location": "Forged by the Nailsmith for 2000 Geo + 2 Pale Ore.",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "⚔️",
+    "wiki": "https://hollowknight.wiki/w/Nail#Upgrades"
+  },
+  {
+    "id": "pure_nail",
+    "name": "Pure Nail (Upgrade 4)",
+    "type": "Nail Upgrade",
+    "location": "Forged by the Nailsmith for 4000 Geo + 3 Pale Ore.",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "✨",
+    "wiki": "https://hollowknight.wiki/w/Nail#Upgrades"
+  },
+
+  {
+    "id": "dream_nail",
+    "name": "Dream Nail",
+    "type": "Dream Nail",
+    "location": "Given by the Seer in Resting Grounds after inspecting the Dreamers memorial.",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "icon": "💠",
+    "wiki": "https://hollowknight.wiki/w/Dream_Nail"
+  },
+  {
+    "id": "awoken_dream_nail",
+    "name": "Awoken Dream Nail",
+    "type": "Dream Nail",
+    "location": "Given by the Seer in Resting Grounds after gathering 1800 Essence (grants access to White Palace).",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "icon": "🌟",
+    "wiki": "https://hollowknight.wiki/w/Dream_Nail#Awoken_Dream_Nail"
+  },
+  {
+    "id": "seer_ascension",
+    "name": "Seer Ascension (2400 Essence)",
+    "type": "Dream Nail",
+    "location": "Speak to the Seer in Resting Grounds after gathering 2400 Essence.",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "icon": "🕊️",
+    "wiki": "https://hollowknight.wiki/w/Seer"
+  },
+
+  {
+    "id": "kings_brand",
+    "name": "King's Brand",
+    "type": "Key Item",
+    "location": "Inside the Cast-Off Shell in Kingdom's Edge after defeating Hornet Sentinel (unlocks The Abyss).",
+    "area": "Kingdom's Edge",
+    "countsFor112": true,
+    "icon": "👑",
+    "wiki": "https://hollowknight.wiki/w/King%27s_Brand"
+  },
+  {
+    "id": "lumafly_lantern",
+    "name": "Lumafly Lantern",
+    "type": "Key Item",
+    "location": "Sold by Sly in Dirtmouth for 1800 Geo (illuminates dark rooms).",
+    "area": "Dirtmouth",
+    "countsFor112": false,
+    "icon": "🏮",
+    "wiki": "https://hollowknight.wiki/w/Lumafly_Lantern"
+  },
+  {
+    "id": "tram_pass",
+    "name": "Tram Pass",
+    "type": "Key Item",
+    "location": "Found inside the Failed Tramway in northwestern Deepnest.",
+    "area": "Deepnest",
+    "countsFor112": false,
+    "icon": "🎫",
+    "wiki": "https://hollowknight.wiki/w/Tram_Pass"
+  },
+  {
+    "id": "shopkeepers_key",
+    "name": "Shopkeeper's Key",
+    "type": "Key Item",
+    "location": "Found in a side room west of the main Crystal Peak bench (expands Sly's stock).",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🗝️",
+    "wiki": "https://hollowknight.wiki/w/Shopkeeper%27s_Key"
+  },
+  {
+    "id": "elegant_key",
+    "name": "Elegant Key",
+    "type": "Key Item",
+    "location": "Sold by Sly in Dirtmouth for 800 Geo after giving him the Shopkeeper's Key.",
+    "area": "Dirtmouth",
+    "countsFor112": false,
+    "icon": "🔑",
+    "wiki": "https://hollowknight.wiki/w/Elegant_Key"
+  },
+  {
+    "id": "love_key",
+    "name": "Love Key",
+    "type": "Key Item",
+    "location": "Found in Queen's Gardens near the Fungal Wastes border (unlocks the Tower of Love).",
+    "area": "Queen's Gardens",
+    "countsFor112": false,
+    "icon": "💜",
+    "wiki": "https://hollowknight.wiki/w/Love_Key"
+  }
+]

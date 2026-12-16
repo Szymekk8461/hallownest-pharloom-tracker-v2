@@ -1,0 +1,870 @@
+[
+  {
+    "id": "mask_shard_1",
+    "name": "Mask Shard #1 (Sly)",
+    "type": "Mask Shard",
+    "location": "Sold by Sly in Dirtmouth for 150 Geo.",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_2",
+    "name": "Mask Shard #2 (Sly)",
+    "type": "Mask Shard",
+    "location": "Sold by Sly in Dirtmouth for 500 Geo.",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_3",
+    "name": "Mask Shard #3 (Sly)",
+    "type": "Mask Shard",
+    "location": "Sold by Sly in Dirtmouth for 800 Geo (requires Shopkeeper's Key).",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_4",
+    "name": "Mask Shard #4 (Sly)",
+    "type": "Mask Shard",
+    "location": "Sold by Sly in Dirtmouth for 1500 Geo (requires Shopkeeper's Key).",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_5",
+    "name": "Mask Shard #5 (Grubfather)",
+    "type": "Mask Shard",
+    "location": "Reward from the Grubfather after rescuing 5 Grubs.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_6",
+    "name": "Mask Shard #6 (Brooding Mawlek)",
+    "type": "Mask Shard",
+    "location": "Dropped upon defeating Brooding Mawlek in the west Crossroads.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_7",
+    "name": "Mask Shard #7 (Goam Cave)",
+    "type": "Mask Shard",
+    "location": "South of the Hot Spring in Forgotten Crossroads; requires Mantis Claw.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_8",
+    "name": "Mask Shard #8 (Queen's Station)",
+    "type": "Mask Shard",
+    "location": "East of Queen's Station through a platforming room with thorns.",
+    "area": "Fungal Wastes",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_9",
+    "name": "Mask Shard #9 (Bretta)",
+    "type": "Mask Shard",
+    "location": "Inside Bretta's house in Dirtmouth after rescuing her in Fungal Wastes.",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_10",
+    "name": "Mask Shard #10 (Stone Sanctuary)",
+    "type": "Mask Shard",
+    "location": "Deep inside Stone Sanctuary in Greenpath (Lumafly Lantern recommended).",
+    "area": "Greenpath",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_11",
+    "name": "Mask Shard #11 (Royal Waterways)",
+    "type": "Mask Shard",
+    "location": "Northwest section of Royal Waterways; swim left under the main bench.",
+    "area": "Royal Waterways",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_12",
+    "name": "Mask Shard #12 (Deepnest / Mantis Lords)",
+    "type": "Mask Shard",
+    "location": "Accessible via Deepnest above Fungal Core; requires Monarch Wings.",
+    "area": "Deepnest",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_13",
+    "name": "Mask Shard #13 (Enraged Guardian)",
+    "type": "Mask Shard",
+    "location": "Dropped upon defeating Enraged Guardian above Crystal Guardian's bench.",
+    "area": "Crystal Peak",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_14",
+    "name": "Mask Shard #14 (The Hive)",
+    "type": "Mask Shard",
+    "location": "Behind a breakable wall in The Hive; bait a Hive Guardian to smash it.",
+    "area": "The Hive",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_15",
+    "name": "Mask Shard #15 (Seer)",
+    "type": "Mask Shard",
+    "location": "Reward from the Seer in Resting Grounds for gathering 1500 Essence.",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+  {
+    "id": "mask_shard_16",
+    "name": "Mask Shard #16 (Delicate Flower)",
+    "type": "Mask Shard",
+    "location": "Reward from the Grey Mourner after delivering the Delicate Flower to Queen's Gardens.",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "icon": "🤍",
+    "wiki": "https://hollowknight.wiki/w/Mask_Shard"
+  },
+
+  {
+    "id": "vessel_fragment_1",
+    "name": "Vessel Fragment #1 (Sly)",
+    "type": "Vessel Fragment",
+    "location": "Sold by Sly in Dirtmouth for 550 Geo.",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_2",
+    "name": "Vessel Fragment #2 (Sly)",
+    "type": "Vessel Fragment",
+    "location": "Sold by Sly in Dirtmouth for 900 Geo (requires Shopkeeper's Key).",
+    "area": "Dirtmouth",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_3",
+    "name": "Vessel Fragment #3 (Greenpath)",
+    "type": "Vessel Fragment",
+    "location": "Near the entrance to Queen's Gardens in western Greenpath.",
+    "area": "Greenpath",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_4",
+    "name": "Vessel Fragment #4 (Crossroads Lift)",
+    "type": "Vessel Fragment",
+    "location": "Left of the City of Tears lift in Forgotten Crossroads (unlock from City side).",
+    "area": "Forgotten Crossroads",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_5",
+    "name": "Vessel Fragment #5 (King's Station)",
+    "type": "Vessel Fragment",
+    "location": "Above King's Station in eastern City of Tears, past an arena.",
+    "area": "City of Tears",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_6",
+    "name": "Vessel Fragment #6 (Deepnest)",
+    "type": "Vessel Fragment",
+    "location": "Above the working Tram in Deepnest, pogoing across Garpedes.",
+    "area": "Deepnest",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_7",
+    "name": "Vessel Fragment #7 (Stag Nest)",
+    "type": "Vessel Fragment",
+    "location": "Found inside the Stag Nest after unlocking all Stag Stations.",
+    "area": "Howling Cliffs",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_8",
+    "name": "Vessel Fragment #8 (Seer)",
+    "type": "Vessel Fragment",
+    "location": "Reward from the Seer in Resting Grounds for gathering 700 Essence.",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+  {
+    "id": "vessel_fragment_9",
+    "name": "Vessel Fragment #9 (Ancient Basin Fountain)",
+    "type": "Vessel Fragment",
+    "location": "Drop 3000 Geo into the fountain in Ancient Basin.",
+    "area": "Ancient Basin",
+    "countsFor112": true,
+    "icon": "⚪",
+    "wiki": "https://hollowknight.wiki/w/Vessel_Fragment"
+  },
+
+  {
+    "id": "pale_ore_1",
+    "name": "Pale Ore #1 (Ancient Basin)",
+    "type": "Pale Ore",
+    "location": "West of the Ancient Basin Tram, guarded by two Lesser Mawleks.",
+    "area": "Ancient Basin",
+    "countsFor112": false,
+    "icon": "💠",
+    "wiki": "https://hollowknight.wiki/w/Pale_Ore"
+  },
+  {
+    "id": "pale_ore_2",
+    "name": "Pale Ore #2 (Seer)",
+    "type": "Pale Ore",
+    "location": "Reward from the Seer in Resting Grounds for gathering 300 Essence.",
+    "area": "Resting Grounds",
+    "countsFor112": false,
+    "icon": "💠",
+    "wiki": "https://hollowknight.wiki/w/Pale_Ore"
+  },
+  {
+    "id": "pale_ore_3",
+    "name": "Pale Ore #3 (Hallownest's Crown)",
+    "type": "Pale Ore",
+    "location": "At the very peak of Crystal Peak, embedded in the Radiance statue.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "💠",
+    "wiki": "https://hollowknight.wiki/w/Pale_Ore"
+  },
+  {
+    "id": "pale_ore_4",
+    "name": "Pale Ore #4 (Nosk)",
+    "type": "Pale Ore",
+    "location": "In the room behind Nosk's boss arena in Deepnest.",
+    "area": "Deepnest",
+    "countsFor112": false,
+    "icon": "💠",
+    "wiki": "https://hollowknight.wiki/w/Pale_Ore"
+  },
+  {
+    "id": "pale_ore_5",
+    "name": "Pale Ore #5 (Grubfather)",
+    "type": "Pale Ore",
+    "location": "Reward from the Grubfather after rescuing 31 Grubs.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "💠",
+    "wiki": "https://hollowknight.wiki/w/Pale_Ore"
+  },
+  {
+    "id": "pale_ore_6",
+    "name": "Pale Ore #6 (Colosseum of Fools)",
+    "type": "Pale Ore",
+    "location": "Reward for completing the Trial of the Conqueror.",
+    "area": "Colosseum of Fools",
+    "countsFor112": false,
+    "icon": "💠",
+    "wiki": "https://hollowknight.wiki/w/Pale_Ore"
+  },
+
+  {
+    "id": "charm_notch_1",
+    "name": "Charm Notch #1 (Salubra — 5 Charms)",
+    "type": "Charm Notch",
+    "location": "Sold by Salubra in Forgotten Crossroads for 120 Geo (requires 5 Charms).",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+  {
+    "id": "charm_notch_2",
+    "name": "Charm Notch #2 (Salubra — 10 Charms)",
+    "type": "Charm Notch",
+    "location": "Sold by Salubra in Forgotten Crossroads for 500 Geo (requires 10 Charms).",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+  {
+    "id": "charm_notch_3",
+    "name": "Charm Notch #3 (Salubra — 18 Charms)",
+    "type": "Charm Notch",
+    "location": "Sold by Salubra in Forgotten Crossroads for 900 Geo (requires 18 Charms).",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+  {
+    "id": "charm_notch_4",
+    "name": "Charm Notch #4 (Salubra — 25 Charms)",
+    "type": "Charm Notch",
+    "location": "Sold by Salubra in Forgotten Crossroads for 1400 Geo (requires 25 Charms).",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+  {
+    "id": "charm_notch_5",
+    "name": "Charm Notch #5 (Fog Canyon)",
+    "type": "Charm Notch",
+    "location": "Northeast Fog Canyon in a room filled with explosive Ooma; requires Isma's Tear or Shade Cloak.",
+    "area": "Fog Canyon",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+  {
+    "id": "charm_notch_6",
+    "name": "Charm Notch #6 (Shrumal Ogres)",
+    "type": "Charm Notch",
+    "location": "Defeat the two Shrumal Ogres in southeastern Fungal Wastes.",
+    "area": "Fungal Wastes",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+  {
+    "id": "charm_notch_7",
+    "name": "Charm Notch #7 (Colosseum of Fools)",
+    "type": "Charm Notch",
+    "location": "Reward for completing the Trial of the Warrior.",
+    "area": "Colosseum of Fools",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+  {
+    "id": "charm_notch_8",
+    "name": "Charm Notch #8 (Troupe Master Grimm)",
+    "type": "Charm Notch",
+    "location": "Dropped upon defeating Troupe Master Grimm in Dirtmouth.",
+    "area": "Dirtmouth",
+    "countsFor112": false,
+    "icon": "🔘",
+    "wiki": "https://hollowknight.wiki/w/Charm_Notch"
+  },
+
+  {
+    "id": "grub_01",
+    "name": "Grub #1 — Forgotten Crossroads (False Knight)",
+    "type": "Grub",
+    "location": "Above the False Knight arena, behind a breakable wall to the left.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Forgotten_Crossroads"
+  },
+  {
+    "id": "grub_02",
+    "name": "Grub #2 — Forgotten Crossroads (Vengefly Guard)",
+    "type": "Grub",
+    "location": "Center-west Crossroads in a tall shaft, guarded by a Vengefly.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Forgotten_Crossroads"
+  },
+  {
+    "id": "grub_03",
+    "name": "Grub #3 — Forgotten Crossroads (Acid Pool)",
+    "type": "Grub",
+    "location": "East of the Forgotten Crossroads Stag Station, across a small acid pool.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Forgotten_Crossroads"
+  },
+  {
+    "id": "grub_04",
+    "name": "Grub #4 — Forgotten Crossroads (Spike Corridor)",
+    "type": "Grub",
+    "location": "Southeast Crossroads near the Fungal Wastes entrance; nail-pogo across spikes.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Forgotten_Crossroads"
+  },
+  {
+    "id": "grub_05",
+    "name": "Grub #5 — Forgotten Crossroads (Crystal Peak Entry)",
+    "type": "Grub",
+    "location": "Upper-east Crossroads near the Crystal Peak entrance; requires Mantis Claw.",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Forgotten_Crossroads"
+  },
+
+  {
+    "id": "grub_06",
+    "name": "Grub #6 — Greenpath (Moss Knight)",
+    "type": "Grub",
+    "location": "Northeast Greenpath in a lush chamber guarded by a Moss Knight.",
+    "area": "Greenpath",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Greenpath"
+  },
+  {
+    "id": "grub_07",
+    "name": "Grub #7 — Greenpath (Durandoo Acid)",
+    "type": "Grub",
+    "location": "Middle Greenpath above an acid pit; pogo off Durandoos to reach the ledge.",
+    "area": "Greenpath",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Greenpath"
+  },
+  {
+    "id": "grub_08",
+    "name": "Grub #8 — Greenpath (Hunter's Journal)",
+    "type": "Grub",
+    "location": "South of the Hunter's lair in central-east Greenpath.",
+    "area": "Greenpath",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Greenpath"
+  },
+  {
+    "id": "grub_09",
+    "name": "Grub #9 — Greenpath (Queen's Gardens Border)",
+    "type": "Grub",
+    "location": "Southwest Greenpath near the Queen's Gardens gate; requires Mantis Claw.",
+    "area": "Greenpath",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Greenpath"
+  },
+
+  {
+    "id": "grub_10",
+    "name": "Grub #10 — Fungal Wastes (Bouncy Mushrooms)",
+    "type": "Grub",
+    "location": "East of Queen's Station, bouncing up purple mushrooms with Mantis Claw.",
+    "area": "Fungal Wastes",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Fungal_Wastes"
+  },
+  {
+    "id": "grub_11",
+    "name": "Grub #11 — Fungal Wastes (Spore Shroom)",
+    "type": "Grub",
+    "location": "West Fungal Wastes near the Spore Shroom charm and Queen's Gardens entrance.",
+    "area": "Fungal Wastes",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Fungal_Wastes"
+  },
+
+  {
+    "id": "grub_12",
+    "name": "Grub #12 — City of Tears (West Guard)",
+    "type": "Grub",
+    "location": "Left side of City of Tears on an upper platform guarded by a Great Husk Sentry.",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+  {
+    "id": "grub_13",
+    "name": "Grub #13 — City of Tears (Soul Sanctum)",
+    "type": "Grub",
+    "location": "Inside Soul Sanctum, behind a breakable wall in the upper hallways.",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+  {
+    "id": "grub_14",
+    "name": "Grub #14 — City of Tears (Desolate Dive)",
+    "type": "Grub",
+    "location": "At the bottom of the Desolate Dive exit shaft out of Soul Sanctum.",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+  {
+    "id": "grub_15",
+    "name": "Grub #15 — City of Tears (Watcher's Spire)",
+    "type": "Grub",
+    "location": "Inside Watcher's Spire below the Watcher Knights arena, behind a breakable wall.",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+  {
+    "id": "grub_16",
+    "name": "Grub #16 — City of Tears (King's Station)",
+    "type": "Grub",
+    "location": "In a side room above King's Station; requires Monarch Wings or Crystal Heart.",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+
+  {
+    "id": "grub_17",
+    "name": "Grub #17 — Tower of Love (Left Jar)",
+    "type": "Grub",
+    "location": "Top of the Tower of Love after defeating The Collector (Love Key required).",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+  {
+    "id": "grub_18",
+    "name": "Grub #18 — Tower of Love (Middle Jar)",
+    "type": "Grub",
+    "location": "Top of the Tower of Love after defeating The Collector (Love Key required).",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+  {
+    "id": "grub_19",
+    "name": "Grub #19 — Tower of Love (Right Jar)",
+    "type": "Grub",
+    "location": "Top of the Tower of Love after defeating The Collector (Love Key required).",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#City_of_Tears"
+  },
+
+  {
+    "id": "grub_20",
+    "name": "Grub #20 — Crystal Peak (Crystal Heart Gauntlet)",
+    "type": "Grub",
+    "location": "West of the Crystal Heart chamber, past a timing gauntlet of rotating crystal lasers.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Crystal_Peak"
+  },
+  {
+    "id": "grub_21",
+    "name": "Grub #21 — Crystal Peak (Lower Crusher)",
+    "type": "Grub",
+    "location": "Below the main Crystal Peak bench, past a sequence of piston crushers.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Crystal_Peak"
+  },
+  {
+    "id": "grub_22",
+    "name": "Grub #22 — Crystal Peak (Upper Crusher)",
+    "type": "Grub",
+    "location": "Upper-central Crystal Peak above the bench, through a vertical crusher shaft.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Crystal_Peak"
+  },
+  {
+    "id": "grub_23",
+    "name": "Grub #23 — Crystal Peak (Crystal Guardian)",
+    "type": "Grub",
+    "location": "West of Crystal Guardian's bench; requires Monarch Wings to reach the high alcove.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Crystal_Peak"
+  },
+  {
+    "id": "grub_24",
+    "name": "Grub #24 — Crystal Peak (Hallownest's Crown)",
+    "type": "Grub",
+    "location": "Near the base of the climb to Hallownest's Crown; requires Monarch Wings.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Crystal_Peak"
+  },
+  {
+    "id": "grub_25",
+    "name": "Grub #25 — Crystal Peak (Mimic Room)",
+    "type": "Grub",
+    "location": "In a side room in eastern Crystal Peak alongside three Grub Mimics.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Crystal_Peak"
+  },
+  {
+    "id": "grub_26",
+    "name": "Grub #26 — Crystal Peak (Crystallized Mound)",
+    "type": "Grub",
+    "location": "Inside the Crystallized Mound above Resting Grounds; requires Desolate Dive.",
+    "area": "Crystal Peak",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Crystal_Peak"
+  },
+
+  {
+    "id": "grub_27",
+    "name": "Grub #27 — Royal Waterways (Hwurmp Ceiling)",
+    "type": "Grub",
+    "location": "Central Royal Waterways; pogo off a Hwurmp into a hidden ceiling opening.",
+    "area": "Royal Waterways",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Royal_Waterways"
+  },
+  {
+    "id": "grub_28",
+    "name": "Grub #28 — Royal Waterways (Tram Shaft)",
+    "type": "Grub",
+    "location": "Bottom-right of Royal Waterways, accessible via the Ancient Basin tram shaft.",
+    "area": "Royal Waterways",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Royal_Waterways"
+  },
+  {
+    "id": "grub_29",
+    "name": "Grub #29 — Royal Waterways (Isma's Grove)",
+    "type": "Grub",
+    "location": "Inside Isma's Grove; use Crystal Heart across the acid pool before Isma's Tear.",
+    "area": "Royal Waterways",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Royal_Waterways"
+  },
+
+  {
+    "id": "grub_30",
+    "name": "Grub #30 — Deepnest (Mimic Wall)",
+    "type": "Grub",
+    "location": "Near the Fungal Wastes border in upper Deepnest, behind a breakable wall.",
+    "area": "Deepnest",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Deepnest"
+  },
+  {
+    "id": "grub_31",
+    "name": "Grub #31 — Deepnest (Spike Ceiling)",
+    "type": "Grub",
+    "location": "In a spike-filled corridor west of the Failed Tramway.",
+    "area": "Deepnest",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Deepnest"
+  },
+  {
+    "id": "grub_32",
+    "name": "Grub #32 — Deepnest (Nosk's Lair)",
+    "type": "Grub",
+    "location": "In a hidden chamber directly above Nosk's boss arena.",
+    "area": "Deepnest",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Deepnest"
+  },
+  {
+    "id": "grub_33",
+    "name": "Grub #33 — Deepnest (Dark Room)",
+    "type": "Grub",
+    "location": "Southeast of the Deepnest Hot Spring in a dark maze (Lumafly Lantern needed).",
+    "area": "Deepnest",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Deepnest"
+  },
+  {
+    "id": "grub_34",
+    "name": "Grub #34 — Deepnest (Beast's Den)",
+    "type": "Grub",
+    "location": "Inside Beast's Den in Distant Village, behind a breakable wall in the upper web tunnels.",
+    "area": "Deepnest",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Deepnest"
+  },
+
+  {
+    "id": "grub_35",
+    "name": "Grub #35 — Ancient Basin (Broken Vessel)",
+    "type": "Grub",
+    "location": "Above the Broken Vessel boss arena; requires Monarch Wings.",
+    "area": "Ancient Basin",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Ancient_Basin"
+  },
+  {
+    "id": "grub_36",
+    "name": "Grub #36 — Ancient Basin (Monarch Wings)",
+    "type": "Grub",
+    "location": "East of the Ancient Basin bench, near the Monarch Wings chamber; requires Desolate Dive.",
+    "area": "Ancient Basin",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Ancient_Basin"
+  },
+
+  {
+    "id": "grub_37",
+    "name": "Grub #37 — Kingdom's Edge (Oro's Hut)",
+    "type": "Grub",
+    "location": "Inside a vertical shaft directly beneath Nailmaster Oro's hut; requires Desolate Dive.",
+    "area": "Kingdom's Edge",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Kingdom's_Edge"
+  },
+  {
+    "id": "grub_38",
+    "name": "Grub #38 — Kingdom's Edge (Primal Aspid Cavern)",
+    "type": "Grub",
+    "location": "Central Kingdom's Edge behind a breakable wall guarded by Primal Aspids.",
+    "area": "Kingdom's Edge",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Kingdom's_Edge"
+  },
+
+  {
+    "id": "grub_39",
+    "name": "Grub #39 — Queen's Gardens (Lower Gardens)",
+    "type": "Grub",
+    "location": "Bottom-center of Queen's Gardens, behind a breakable wall past thorny platforms.",
+    "area": "Queen's Gardens",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Queen's_Gardens"
+  },
+  {
+    "id": "grub_40",
+    "name": "Grub #40 — Queen's Gardens (Upper Greenhouse)",
+    "type": "Grub",
+    "location": "Upper-east Queen's Gardens near the Stag Station, reached via Crystal Heart.",
+    "area": "Queen's Gardens",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Queen's_Gardens"
+  },
+  {
+    "id": "grub_41",
+    "name": "Grub #41 — Queen's Gardens (White Lady)",
+    "type": "Grub",
+    "location": "Just outside the White Lady's cocoon in western Queen's Gardens.",
+    "area": "Queen's Gardens",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Queen's_Gardens"
+  },
+
+  {
+    "id": "grub_42",
+    "name": "Grub #42 — Fog Canyon (Archives Crystal Heart)",
+    "type": "Grub",
+    "location": "East of the Overgrown Mound; use Crystal Heart across a long stretch of thorns.",
+    "area": "Fog Canyon",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Fog_Canyon"
+  },
+
+  {
+    "id": "grub_43",
+    "name": "Grub #43 — Resting Grounds (Catacombs)",
+    "type": "Grub",
+    "location": "Inside the crypts beneath Resting Grounds, behind a breakable wall.",
+    "area": "Resting Grounds",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Resting_Grounds"
+  },
+
+  {
+    "id": "grub_44",
+    "name": "Grub #44 — Howling Cliffs (Windy Summit)",
+    "type": "Grub",
+    "location": "Northwest Howling Cliffs, tucked inside an alcove near the wind barrier.",
+    "area": "Howling Cliffs",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#Howling_Cliffs"
+  },
+
+  {
+    "id": "grub_45",
+    "name": "Grub #45 — The Hive (External Wall)",
+    "type": "Grub",
+    "location": "In a hidden pocket of The Hive accessible from the Kingdom's Edge exterior; requires Crystal Heart & Monarch Wings.",
+    "area": "The Hive",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#The_Hive"
+  },
+  {
+    "id": "grub_46",
+    "name": "Grub #46 — The Hive (Upper Chamber)",
+    "type": "Grub",
+    "location": "Upper-central room of The Hive; requires Monarch Wings or pogoing off a Hive Soldier.",
+    "area": "The Hive",
+    "countsFor112": false,
+    "icon": "🐛",
+    "wiki": "https://hollowknight.wiki/w/Grub#The_Hive"
+  }
+]
