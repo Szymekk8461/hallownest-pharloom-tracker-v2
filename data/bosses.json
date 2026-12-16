@@ -1,0 +1,114 @@
+[
+  {
+    "id": "gruz_mother",
+    "name": "Gruz Mother",
+    "location": "Forgotten Crossroads – large room in the lower-right area",
+    "area": "Forgotten Crossroads",
+    "percent": 1,
+    "icon": "🐞"
+  },
+  {
+    "id": "false_knight",
+    "name": "False Knight",
+    "location": "Forgotten Crossroads – central boss arena (story fight)",
+    "area": "Forgotten Crossroads",
+    "percent": 1,
+    "icon": "🛡️"
+  },
+  {
+    "id": "brooding_mawlek",
+    "name": "Brooding Mawlek",
+    "location": "Forgotten Crossroads – locked room near the hot spring (requires Mothwing Cloak or careful jumps)",
+    "area": "Forgotten Crossroads",
+    "percent": 1,
+    "icon": "🦷"
+  },
+  {
+    "id": "hornet_protector",
+    "name": "Hornet Protector",
+    "location": "Greenpath – main path, after the lake of Unn area",
+    "area": "Greenpath",
+    "percent": 1,
+    "icon": "🪡"
+  },
+  {
+    "id": "mantis_lords",
+    "name": "Mantis Lords",
+    "location": "Fungal Wastes / Mantis Village – deep in the village, after proving yourself",
+    "area": "Fungal Wastes",
+    "percent": 1,
+    "icon": "⚔️"
+  },
+  {
+    "id": "soul_master",
+    "name": "Soul Master",
+    "location": "City of Tears – Soul Sanctum (upper levels)",
+    "area": "City of Tears",
+    "percent": 1,
+    "icon": "👻"
+  },
+  {
+    "id": "dung_defender",
+    "name": "Dung Defender",
+    "location": "Royal Waterways – eastern side, past the acid and pipes",
+    "area": "Royal Waterways",
+    "percent": 1,
+    "icon": "🪲"
+  },
+  {
+    "id": "nosk",
+    "name": "Nosk",
+    "location": "Deepnest – deep eastern caves, mimic area",
+    "area": "Deepnest",
+    "percent": 1,
+    "icon": "🕷️"
+  },
+  {
+    "id": "broken_vessel",
+    "name": "Broken Vessel",
+    "location": "Ancient Basin – western side, near the tram",
+    "area": "Ancient Basin",
+    "percent": 1,
+    "icon": "🖤"
+  },
+  {
+    "id": "watcher_knight",
+    "name": "Watcher Knight",
+    "location": "City of Tears – Watcher's Spire (top of the tall building)",
+    "area": "City of Tears",
+    "percent": 1,
+    "icon": "👁️"
+  },
+  {
+    "id": "uumuu",
+    "name": "Uumuu",
+    "location": "Fog Canyon – Teacher's Archives (requires Isma's Tear or careful pathing)",
+    "area": "Fog Canyon",
+    "percent": 1,
+    "icon": "🪼"
+  },
+  {
+    "id": "hornet_sentinel",
+    "name": "Hornet Sentinel",
+    "location": "Kingdom's Edge – high up near the Cast-Off Shell",
+    "area": "Kingdom's Edge",
+    "percent": 1,
+    "icon": "🪡"
+  },
+  {
+    "id": "the_collector",
+    "name": "The Collector",
+    "location": "City of Tears – Tower of Love (requires Love Key)",
+    "area": "City of Tears",
+    "percent": 1,
+    "icon": "🎁"
+  },
+  {
+    "id": "traitor_lord",
+    "name": "Traitor Lord",
+    "location": "Queen's Gardens – deep in the gardens, after the Traitor's Child room",
+    "area": "Queen's Gardens",
+    "percent": 1,
+    "icon": "🗡️"
+  }
+]
