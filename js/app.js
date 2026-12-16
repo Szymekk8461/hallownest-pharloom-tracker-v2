@@ -1,10 +1,11 @@
-// Hallownest Tracker – Core App Logic (v0.7 – Complete 112% Categories)
-// Progress is stored in localStorage per profile
+// Hallownest Tracker – Core App Logic (v0.9 – Polished UI + List/Grid/Compact Display Modes)
+// Progress & layout preferences are stored in localStorage
 
 const STORAGE_KEY = 'hallownest-tracker';
 
 let state = {
   currentProfile: 'default',
+  displayMode: 'list', // 'list' | 'grid' | 'compact'
   profiles: {
     default: { name: 'You', checked: {} }
   }
@@ -42,7 +43,14 @@ mapSourceBtns.forEach(btn => {
 
 function setActiveView(viewId) {
   navItems.forEach(b => b.classList.toggle('active', b.dataset.view === viewId));
-  views.forEach(v => v.classList.toggle('active', v.id === `view-${viewId}`));
+  views.forEach(v => {
+    const isTarget = v.id === `view-${viewId}`;
+    v.classList.remove('active');
+    if (isTarget) {
+      void v.offsetWidth; // trigger smooth entrance animation
+      v.classList.add('active');
+    }
+  });
   if (viewId === 'bosses') renderBosses();
   if (viewId === 'charms') renderCharms();
   if (viewId === 'collectibles') renderCollectibles();
@@ -58,6 +66,7 @@ function loadState() {
       const parsed = JSON.parse(raw);
       state = { ...state, ...parsed };
       if (!state.profiles[state.currentProfile]) state.currentProfile = 'default';
+      if (!['list', 'grid', 'compact'].includes(state.displayMode)) state.displayMode = 'list';
     }
   } catch (e) { console.warn(e); }
   updateProfileSelect();
@@ -151,7 +160,7 @@ function getCollectibles112Percent() {
   const items = categories.collectibles.data;
   const shards = items.filter(i => i.type === 'Mask Shard' && isChecked(i.id)).length;
   const vessels = items.filter(i => i.type === 'Vessel Fragment' && isChecked(i.id)).length;
-  return Math.floor(shards / 4) + Math.floor(vessels / 3); // 4 shards = 1% (max 4%), 3 fragments = 1% (max 3%)
+  return Math.floor(shards / 4) + Math.floor(vessels / 3);
 }
 
 const TWO_PERCENT_IDS = new Set([
@@ -204,10 +213,17 @@ function renderChecklist(key) {
         ? ` for 112% (+${getAbilities112Percent()}% earned)`
         : '';
 
+  const modeClass = `view-${state.displayMode}`;
+
   let html = `
     <div class="list-header">
       <div class="list-stats">
         ${done} / ${total}${statNote} · showing ${list.length} of ${cat.data.length} ${cat.noun}
+      </div>
+      <div class="layout-switcher" role="group" aria-label="Display layout">
+        <button class="layout-btn ${state.displayMode === 'list' ? 'active' : ''}" data-layout="list" title="Detailed list view">☰ List</button>
+        <button class="layout-btn ${state.displayMode === 'grid' ? 'active' : ''}" data-layout="grid" title="Square cards view">⊞ Squares</button>
+        <button class="layout-btn ${state.displayMode === 'compact' ? 'active' : ''}" data-layout="compact" title="Compact view">≣ Compact</button>
       </div>
     </div>
     <div class="filters-row">
@@ -235,11 +251,11 @@ function renderChecklist(key) {
         <button class="filter-btn ${cat.sortByArea?'active':''}" data-role="sort">Sort by area</button>
       </div>
     </div>
-    <div class="item-list">
+    <div class="item-list ${modeClass}">
   `;
 
   let lastArea = null;
-  list.forEach(item => {
+  list.forEach((item, idx) => {
     if (cat.sortByArea && item.area !== lastArea) {
       html += `<div class="area-header">${item.area}</div>`;
       lastArea = item.area;
@@ -250,8 +266,9 @@ function renderChecklist(key) {
     const wiki = item.wiki
       ? `<a class="wiki-btn" href="${item.wiki}" target="_blank" rel="noopener noreferrer" title="Open ${item.name} on the Hollow Knight wiki">Wiki ↗</a>`
       : '';
+    const delay = Math.min(idx * 15, 250);
     html += `
-      <div class="item-card ${checked ? 'checked' : ''}" data-id="${item.id}">
+      <div class="item-card ${checked ? 'checked' : ''}" data-id="${item.id}" style="animation-delay: ${delay}ms">
         <div class="item-check">${checked ? '✓' : ''}</div>
         <div class="item-icon">${item.icon || cat.icon}</div>
         <div class="item-info">
@@ -275,6 +292,14 @@ function renderChecklist(key) {
       if (e.target.closest('.wiki-btn')) return;
       toggleChecked(card.dataset.id);
       renderChecklist(key);
+    });
+  });
+
+  cat.listEl.querySelectorAll('[data-layout]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.displayMode = btn.dataset.layout;
+      saveState();
+      renderAllViews();
     });
   });
 
@@ -427,7 +452,7 @@ async function init() {
   updateOverviewCards();
   updateOverallProgress();
   renderAllViews();
-  console.log('Hallownest Tracker v0.7 – full 112% checklist ready.');
+  console.log('Hallownest Tracker v0.9 – ready.');
 }
 
 init();
