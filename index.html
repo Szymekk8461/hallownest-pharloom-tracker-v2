@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hallownest Tracker — Hollow Knight 112%</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- Top Header -->
+    <header class="header">
+      <div class="header-left">
+        <h1 class="logo">Hallownest Tracker</h1>
+        <span class="subtitle">112% Completion</span>
+      </div>
+      <div class="header-center">
+        <div class="overall-progress">
+          <div class="percent" id="overall-percent">0%</div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="overall-fill" style="width: 0%"></div>
+          </div>
+          <div class="progress-label">Overall Progress</div>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="profile-switcher">
+          <label for="profile-select">Profile</label>
+          <select id="profile-select">
+            <option value="default">You</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <nav class="nav">
+          <button class="nav-item active" data-view="overview">
+            <span class="nav-icon">◆</span> Overview
+          </button>
+          <button class="nav-item" data-view="bosses">
+            <span class="nav-icon">⚔</span> Bosses
+          </button>
+          <button class="nav-item" data-view="charms">
+            <span class="nav-icon">◇</span> Charms
+          </button>
+          <button class="nav-item" data-view="collectibles">
+            <span class="nav-icon">●</span> Collectibles
+          </button>
+          <button class="nav-item" data-view="abilities">
+            <span class="nav-icon">↑</span> Abilities & Spells
+          </button>
+          <button class="nav-item" data-view="map">
+            <span class="nav-icon">◎</span> Map
+          </button>
+          <button class="nav-item" data-view="settings">
+            <span class="nav-icon">⚙</span> Settings
+          </button>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="save-status" id="save-status">Progress saved locally</p>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="content" id="content">
+        <!-- Overview View (default) -->
+        <section class="view active" id="view-overview">
+          <h2 class="view-title">Overview</h2>
+          <p class="view-desc">Track your progress toward 112% completion across all categories.</p>
+          
+          <div class="category-grid" id="category-grid">
+            <!-- Category cards will be injected by JS -->
+            <div class="category-card placeholder">
+              <div class="card-icon">⚔</div>
+              <div class="card-info">
+                <h3>Bosses</h3>
+                <div class="card-progress">0 / 14</div>
+                <div class="mini-bar"><div class="mini-fill" style="width:0%"></div></div>
+              </div>
+            </div>
+            <div class="category-card placeholder">
+              <div class="card-icon">◇</div>
+              <div class="card-info">
+                <h3>Charms</h3>
+                <div class="card-progress">0 / 40</div>
+                <div class="mini-bar"><div class="mini-fill" style="width:0%"></div></div>
+              </div>
+            </div>
+            <div class="category-card placeholder">
+              <div class="card-icon">●</div>
+              <div class="card-info">
+                <h3>Collectibles</h3>
+                <div class="card-progress">0 / —</div>
+                <div class="mini-bar"><div class="mini-fill" style="width:0%"></div></div>
+              </div>
+            </div>
+            <div class="category-card placeholder">
+              <div class="card-icon">↑</div>
+              <div class="card-info">
+                <h3>Abilities</h3>
+                <div class="card-progress">0 / —</div>
+                <div class="mini-bar"><div class="mini-fill" style="width:0%"></div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Other views (placeholders for now) -->
+        <section class="view" id="view-bosses">
+          <h2 class="view-title">Bosses</h2>
+          <p class="view-desc">Defeat the required bosses for completion percentage.</p>
+          <div class="item-list" id="bosses-list">
+            <p class="coming-soon">Boss checklist coming next…</p>
+          </div>
+        </section>
+
+        <section class="view" id="view-charms">
+          <h2 class="view-title">Charms</h2>
+          <p class="view-desc">Collect all charms that count toward 112%.</p>
+          <div class="item-list" id="charms-list">
+            <p class="coming-soon">Charm checklist coming next…</p>
+          </div>
+        </section>
+
+        <section class="view" id="view-collectibles">
+          <h2 class="view-title">Collectibles</h2>
+          <p class="view-desc">Mask Shards, Vessel Fragments, Grubs, and more.</p>
+          <div class="item-list" id="collectibles-list">
+            <p class="coming-soon">Collectibles checklist coming next…</p>
+          </div>
+        </section>
+
+        <section class="view" id="view-abilities">
+          <h2 class="view-title">Abilities & Spells</h2>
+          <p class="view-desc">Movement abilities, spells, nail arts, and upgrades.</p>
+          <div class="item-list" id="abilities-list">
+            <p class="coming-soon">Abilities checklist coming next…</p>
+          </div>
+        </section>
+
+        <section class="view" id="view-map">
+          <h2 class="view-title">Map</h2>
+          <p class="view-desc">Interactive map of Hallownest (coming soon).</p>
+          <div class="map-placeholder">
+            <p>Map view will be added later.</p>
+          </div>
+        </section>
+
+        <section class="view" id="view-settings">
+          <h2 class="view-title">Settings</h2>
+          <div class="settings-panel">
+            <div class="setting-group">
+              <h3>Profiles</h3>
+              <p>Switch between profiles for you and your friends. Progress is saved in this browser.</p>
+              <button class="btn" id="add-profile-btn">Add Profile</button>
+            </div>
+            <div class="setting-group">
+              <h3>Data</h3>
+              <button class="btn secondary" id="export-btn">Export Progress</button>
+              <button class="btn secondary" id="import-btn">Import Progress</button>
+              <button class="btn danger" id="reset-btn">Reset Current Profile</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
