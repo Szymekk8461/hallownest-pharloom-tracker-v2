@@ -1,4 +1,4 @@
-// Hallownest Tracker – Core App Logic (v1.2 – Segregated Categories, Exact Item % Marks & PNG Icons)
+// Hallownest Tracker – Core App Logic (v1.2 – Segregated Categories, Exact Item % Marks, PNG Icons & Mobile Drawer)
 // Progress & layout preferences are stored in localStorage
 
 const STORAGE_KEY = 'hallownest-tracker';
@@ -22,6 +22,33 @@ const charmsListEl = document.getElementById('charms-list');
 const collectiblesListEl = document.getElementById('collectibles-list');
 const abilitiesListEl = document.getElementById('abilities-list');
 const dreamsTrialsListEl = document.getElementById('dreams-trials-list');
+
+// ----- Mobile Extendable Sidebar Drawer -----
+const menuToggleBtn = document.getElementById('menu-toggle');
+const sidebarEl = document.getElementById('sidebar');
+const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+
+function setSidebarOpen(isOpen) {
+  if (!sidebarEl || !sidebarBackdrop || !menuToggleBtn) return;
+  sidebarEl.classList.toggle('open', isOpen);
+  sidebarBackdrop.classList.toggle('open', isOpen);
+  menuToggleBtn.setAttribute('aria-expanded', String(isOpen));
+  menuToggleBtn.textContent = isOpen ? '✕' : '☰';
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+}
+
+menuToggleBtn?.addEventListener('click', () => {
+  const isOpen = sidebarEl?.classList.contains('open');
+  setSidebarOpen(!isOpen);
+});
+
+sidebarBackdrop?.addEventListener('click', () => setSidebarOpen(false));
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    setSidebarOpen(false);
+  }
+});
 
 navItems.forEach(btn => {
   btn.addEventListener('click', () => setActiveView(btn.dataset.view));
@@ -51,6 +78,7 @@ function setActiveView(viewId) {
       v.classList.add('active');
     }
   });
+  setSidebarOpen(false);
   if (viewId === 'bosses') renderBosses();
   if (viewId === 'charms') renderCharms();
   if (viewId === 'collectibles') renderCollectibles();
