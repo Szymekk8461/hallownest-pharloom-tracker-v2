@@ -70,7 +70,9 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 - │   ├── side-collectibles    # Contains icons for side collectibles
 - │   ├── hunters-journal      # Contains icons for hunter's journal
 - │   ├── category-icons       # Contains icons for category icons
-- │   └── dreams-trials        # Contains icons for dreams & trials
+- │   ├── dreams-trials        # Contains icons for dreams & trials
+- │   ├── favicon.ico
+- │   └── logo.png
 - └── README.md
 
 ## Changelog
