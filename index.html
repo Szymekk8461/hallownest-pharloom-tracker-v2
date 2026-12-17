@@ -52,19 +52,25 @@
             <span class="nav-icon">◆</span> Overview
           </button>
           <button class="nav-item" data-view="bosses">
-            <span class="nav-icon">⚔</span> Bosses
+            <span class="nav-icon"><img src="assets/category-icons/False_Knight.png" alt="" onerror="this.outerHTML='⚔'"></span> Bosses
           </button>
           <button class="nav-item" data-view="charms">
-            <span class="nav-icon">◇</span> Charms
+            <span class="nav-icon"><img src="assets/category-icons/Wayward_Compass.png" alt="" onerror="this.outerHTML='◇'"></span> Charms
           </button>
           <button class="nav-item" data-view="collectibles">
-            <span class="nav-icon">●</span> Collectibles
+            <span class="nav-icon"><img src="assets/category-icons/Mask_Shard.png" alt="" onerror="this.outerHTML='●'"></span> Collectibles
           </button>
           <button class="nav-item" data-view="abilities">
-            <span class="nav-icon">↑</span> Abilities & Spells
+            <span class="nav-icon"><img src="assets/category-icons/Mothwing_Cloak.png" alt="" onerror="this.outerHTML='↑'"></span> Abilities & Spells
           </button>
           <button class="nav-item" data-view="dreams-trials">
-            <span class="nav-icon">✦</span> Dreams & Trials
+            <span class="nav-icon"><img src="assets/category-icons/Awoken_Dream_Nail.png" alt="" onerror="this.outerHTML='✦'"></span> Dreams & Trials
+          </button>
+          <button class="nav-item" data-view="side-collectibles">
+            <span class="nav-icon"><img src="assets/side-collectibles/Rancid_Egg.png" alt="" onerror="this.outerHTML='🥚'"></span> Side Collectibles
+          </button>
+          <button class="nav-item" data-view="hunters-journal">
+            <span class="nav-icon"><img src="assets/hunters-journal/Hunter's_Mark.png" alt="" onerror="this.outerHTML='📖'"></span> Hunter's Journal
           </button>
           <button class="nav-item" data-view="map">
             <span class="nav-icon">◎</span> Map
@@ -88,7 +94,7 @@
           <div class="category-grid" id="category-grid">
             <!-- Category cards will be injected by JS -->
             <div class="category-card placeholder">
-              <div class="card-icon">⚔</div>
+              <div class="card-icon"><img src="assets/category-icons/False_Knight.png" alt="" onerror="this.outerHTML='⚔'"></div>
               <div class="card-info">
                 <h3>Bosses</h3>
                 <div class="card-progress">0 / 17</div>
@@ -96,7 +102,7 @@
               </div>
             </div>
             <div class="category-card placeholder">
-              <div class="card-icon">◇</div>
+              <div class="card-icon"><img src="assets/category-icons/Wayward_Compass.png" alt="" onerror="this.outerHTML='◇'"></div>
               <div class="card-info">
                 <h3>Charms</h3>
                 <div class="card-progress">0 / 40</div>
@@ -104,7 +110,7 @@
               </div>
             </div>
             <div class="category-card placeholder">
-              <div class="card-icon">●</div>
+              <div class="card-icon"><img src="assets/category-icons/Mask_Shard.png" alt="" onerror="this.outerHTML='●'"></div>
               <div class="card-info">
                 <h3>Collectibles</h3>
                 <div class="card-progress">0 / —</div>
@@ -112,7 +118,7 @@
               </div>
             </div>
             <div class="category-card placeholder">
-              <div class="card-icon">↑</div>
+              <div class="card-icon"><img src="assets/category-icons/Mothwing_Cloak.png" alt="" onerror="this.outerHTML='↑'"></div>
               <div class="card-info">
                 <h3>Abilities</h3>
                 <div class="card-progress">0 / 19</div>
@@ -120,7 +126,7 @@
               </div>
             </div>
             <div class="category-card placeholder">
-              <div class="card-icon">✦</div>
+              <div class="card-icon"><img src="assets/category-icons/Awoken_Dream_Nail.png" alt="" onerror="this.outerHTML='✦'"></div>
               <div class="card-info">
                 <h3>Dreams & Trials</h3>
                 <div class="card-progress">0 / 21</div>
@@ -171,6 +177,22 @@
           </div>
         </section>
 
+        <section class="view" id="view-side-collectibles">
+          <h2 class="view-title">Side Collectibles</h2>
+          <p class="view-desc">Extra relics and tradeables (Rancid Eggs, Wanderer's Journals, Hallownest Seals, King's Idols, and Arcane Eggs) — outside 112% completion.</p>
+          <div class="item-list" id="side-collectibles-list">
+            <p class="coming-soon">Loading side collectibles…</p>
+          </div>
+        </section>
+
+        <section class="view" id="view-hunters-journal">
+          <h2 class="view-title">Hunter's Journal</h2>
+          <p class="view-desc">All 168 Hunter's Journal entries across base game and DLC (Hidden Dreams, Grimm Troupe, Lifeblood, and Godmaster) — outside 112% completion.</p>
+          <div class="item-list" id="hunters-journal-list">
+            <p class="coming-soon">Loading Hunter's Journal entries…</p>
+          </div>
+        </section>
+
         <section class="view" id="view-map">
           <div class="map-header">
             <div>
@@ -217,7 +239,7 @@
             <div><br>
               <h3>About</h3>
               <p>Hallownest Tracker is a fan-made tool for tracking Hollow Knight completion. It is not affiliated with Team Cherry.</p>
-              <p>Version: 1.3</p>
+              <p>Version: 1.5</p>
             </div>
           </div>
         </section>

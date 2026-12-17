@@ -70,6 +70,13 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 
 ## Changelog
 
+- v1.5 Hunter's Journal category
+   - Added hunter's journal category with all 168 entries with icons.
+   - Added new icons for the categories.
+
+- v1.4 Side Collectibles category
+   - Added side collectibles category containing rancid eggs and sellable items.
+
 - v1.3 Phone compatibility
    - Added phone compatibility with extendable menu on the left to choose the categories.
    - Updated overview screen.

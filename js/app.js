@@ -1,4 +1,4 @@
-// Hallownest Tracker – Core App Logic (v1.2 – Segregated Categories, Exact Item % Marks, PNG Icons & Mobile Drawer)
+// Hallownest Tracker – Core App Logic (v1.2 – Segregated Categories, Exact Item % Marks, PNG Icons, Mobile Drawer, Side Collectibles & Hunter's Journal)
 // Progress & layout preferences are stored in localStorage
 
 const STORAGE_KEY = 'hallownest-tracker';
@@ -11,6 +11,236 @@ let state = {
   }
 };
 
+const CATEGORY_ICONS = {
+  bosses: {
+    image: 'assets/category-icons/False_Knight.png',
+    fallback: '⚔'
+  },
+  charms: {
+    image: 'assets/category-icons/Wayward_Compass.png',
+    fallback: '◇'
+  },
+  collectibles: {
+    image: 'assets/category-icons/Mask_Shard.png',
+    fallback: '●'
+  },
+  abilities: {
+    image: 'assets/category-icons/Mothwing_Cloak.png',
+    fallback: '↑'
+  },
+  'dreams-trials': {
+    image: 'assets/category-icons/Awoken_Dream_Nail.png',
+    fallback: '✦'
+  },
+  'side-collectibles': {
+    image: 'assets/side-collectibles/Rancid_Egg.png',
+    fallback: '🥚'
+  },
+  'hunters-journal': {
+    image: "assets/hunters-journal/Hunter's_Mark.png",
+    fallback: '📖'
+  }
+};
+
+function renderCategoryIcon(key) {
+  const cfg = CATEGORY_ICONS[key];
+  if (!cfg) return '';
+  if (!cfg.image) return cfg.fallback;
+  return `<img src="${cfg.image}" alt="" loading="lazy" onerror="this.outerHTML='${cfg.fallback}'">`;
+}
+
+const SIDE_COLLECTIBLE_IMAGES = {
+  'Rancid Egg': "assets/side-collectibles/Rancid_Egg.png",
+  "Wanderer's Journal": "assets/side-collectibles/Wanderer's_Journal.png",
+  'Hallownest Seal': "assets/side-collectibles/Hallownest_Seal.png",
+  "King's Idol": "assets/side-collectibles/King's_Idol.png",
+  'Arcane Egg': "assets/side-collectibles/Arcane_Egg.png"
+};
+
+const JOURNAL_DIR = 'assets/hunters-journal/';
+
+const HUNTERS_JOURNAL_IMAGES = {
+  hj_crawlid: 'Crawlid.png',
+  hj_vengefly: 'Vengefly.png',
+  hj_vengefly_king: 'Vengefly_King.png',
+  hj_gruzzer: 'Gruzzer.png',
+  hj_gruz_mother: 'Gruz_Mother.png',
+  hj_tiktik: 'Tiktik.png',
+  hj_aspid_hunter: 'Aspid_Hunter.png',
+  hj_aspid_mother: 'Aspid_Mother.png',
+  hj_aspid_hatchling: 'Aspid_Hatchling.png',
+  hj_goam: 'Goam.png',
+  hj_wandering_husk: 'Wandering_Husk.png',
+  hj_husk_hornhead: 'Hornhead.png',
+  hj_leaping_husk: 'Leaping_Husk.png',
+  hj_husk_bully: 'Husk_Bully.png',
+  hj_husk_warrior: 'Husk_Warrior.png',
+  hj_husk_guard: 'Husk_Guard.png',
+  hj_entombed_husk: 'Entombed_Husk.png',
+  hj_false_knight: 'False_Knight.png',
+  hj_maggot: 'Maggot.png',
+  hj_menderbug: 'Menderbug.png',
+  hj_lifeseed: 'Lifeseed.png',
+  hj_baldur: 'Baldur.png',
+  hj_elder_baldur: 'Elder_Baldur.png',
+  hj_mosscreep: 'Mosscreep.png',
+  hj_mossfly: 'Mossfly.png',
+  hj_mosskin: 'Mosskin.png',
+  hj_volatile_mosskin: 'Volatile_Mosskin.png',
+  hj_fool_eater: 'Fool_Eater.png',
+  hj_squit: 'Squit.png',
+  hj_obble: 'Obble.png',
+  hj_gulka: 'Gulka.png',
+  hj_maskfly: 'Maskfly.png',
+  hj_moss_charger: 'Moss_Charger.png',
+  hj_massive_moss_charger: 'Massive_Moss_Charger.png',
+  hj_moss_knight: 'Moss_Knight.png',
+  hj_mossy_vagabond: 'Mossy_Vagabond.png',
+  hj_durandoo: 'Durandoo.png',
+  hj_duranda: 'Duranda.png',
+  hj_aluba: 'Aluba.png',
+  hj_charged_lumafly: 'Charged_Lumafly.png',
+  hj_uoma: 'Uoma.png',
+  hj_ooma: 'Ooma.png',
+  hj_uumuu: 'Uumuu.png',
+  hj_ambloom: 'Ambloom.png',
+  hj_fungling: 'Fungling.png',
+  hj_fungoon: 'Fungoon.png',
+  hj_sporg: 'Sporg.png',
+  hj_fungified_husk: 'Fungified_Husk.png',
+  hj_shrumeling: 'Shrumeling.png',
+  hj_shrumal_warrior: 'Shrumal_Warrior.png',
+  hj_shrumal_ogre: 'Shrumal_Ogre.png',
+  hj_mantis_youth: 'Mantis_Youth.png',
+  hj_mantis_warrior: 'Mantis_Warrior.png',
+  hj_mantis_lords: 'Mantis_Lords.png',
+  hj_husk_sentry: 'Husk_Sentry.png',
+  hj_heavy_sentry: 'Heavy_Sentry.png',
+  hj_winged_sentry: 'Winged_Sentry.png',
+  hj_lance_sentry: 'Lance_Sentry.png',
+  hj_mistake: 'Mistake.png',
+  hj_folly: 'Folly.png',
+  hj_soul_twister: 'Soul_Twister.png',
+  hj_soul_warrior: 'Soul_Warrior.png',
+  hj_soul_master: 'Soul_Master.png',
+  hj_husk_dandy: 'Husk_Dandy.png',
+  hj_cowardly_husk: 'Cowardly_Husk.png',
+  hj_gluttonous_husk: 'Gluttonous_Husk.png',
+  hj_gorgeous_husk: 'Gorgeous_Husk.png',
+  hj_great_husk_sentry: 'Great_Husk_Sentry.png',
+  hj_watcher_knight: 'Watcher_Knight.png',
+  hj_the_collector: 'The_Collector.png',
+  hj_belfly: 'Belfly.png',
+  hj_pilflip: 'Pilflip.png',
+  hj_hwurmp: 'Hwurmp.png',
+  hj_bluggsac: 'Bluggsac.png',
+  hj_dung_defender: 'Dung_Defender.png',
+  hj_flukefey: 'Flukefey.png',
+  hj_flukemon: 'Flukemon.png',
+  hj_flukemarm: 'Flukemarm.png',
+  hj_shardmite: 'Shardmite.png',
+  hj_glimback: 'Glimback.png',
+  hj_crystal_hunter: 'Crystal_Hunter.png',
+  hj_crystal_crawler: 'Crystal_Crawler.png',
+  hj_husk_miner: 'Husk_Miner.png',
+  hj_crystallised_husk: 'Crystallised_Husk.png',
+  hj_crystal_guardian: 'Crystal_Guardian.png',
+  hj_furious_vengefly: 'Furious_Vengefly.png',
+  hj_volatile_gruzzer: 'Volatile_Gruzzer.png',
+  hj_violent_husk: 'Violent_Husk.png',
+  hj_slobbering_husk: 'Slobbering_Husk.png',
+  hj_dirtcarver: 'Dirtcarver.png',
+  hj_carver_hatcher: 'Carver_Hatcher.png',
+  hj_garpede: 'Garpede.png',
+  hj_corpse_creeper: 'Corpse_Creeper.png',
+  hj_deepling: 'Deepling.png',
+  hj_deephunter: 'Deephunter.png',
+  hj_little_weaver: 'Little_Weaver.png',
+  hj_stalking_devout: 'Stalking_Devout.png',
+  hj_nosk: 'Nosk.png',
+  hj_shadow_creeper: 'Shadow_Creeper.png',
+  hj_lesser_mawlek: 'Lesser_Mawlek.png',
+  hj_mawlurk: 'Mawlurk.png',
+  hj_brooding_mawlek: 'Brooding_Mawlek.png',
+  hj_lightseed: 'Lightseed.png',
+  hj_infected_balloon: 'Infected_Balloon.png',
+  hj_broken_vessel: 'Broken_Vessel.png',
+  hj_boofly: 'Boofly.png',
+  hj_primal_aspid: 'Primal_Aspid.png',
+  hj_hopper: 'Hopper.png',
+  hj_great_hopper: 'Great_Hopper.png',
+  hj_grub_mimic: 'Grub_Mimic.png',
+  hj_hiveling: 'Hiveling.png',
+  hj_hive_soldier: 'Hive_Soldier.png',
+  hj_hive_guardian: 'Hive_Guardian.png',
+  hj_husk_hive: 'Husk_Hive.png',
+  hj_spiny_husk: 'Spiny_Husk.png',
+  hj_loodle: 'Loodle.png',
+  hj_mantis_petra: 'Mantis_Petra.png',
+  hj_mantis_traitor: 'Mantis_Traitor.png',
+  hj_traitor_lord: 'Traitor_Lord.png',
+  hj_sharp_baldur: 'Sharp_Baldur.png',
+  hj_armoured_squit: 'Armoured_Squit.png',
+  hj_battle_obble: 'Battle_Obble.png',
+  hj_oblobbles: 'Oblobbles.png',
+  hj_shielded_fool: 'Shielded_Fool.png',
+  hj_sturdy_fool: 'Sturdy_Fool.png',
+  hj_winged_fool: 'Winged_Fool.png',
+  hj_heavy_fool: 'Heavy_Fool.png',
+  hj_death_loodle: 'Death_Loodle.png',
+  hj_volt_twister: 'Volt_Twister.png',
+  hj_god_tamer: 'God_Tamer.png',
+  hj_zote: 'Zote.png',
+  hj_xero: 'Xero.png',
+  hj_gorb: 'Gorb.png',
+  hj_elder_hu: 'Elder_Hu.png',
+  hj_marmu: 'Marmu.png',
+  hj_no_eyes: 'No_Eyes.png',
+  hj_galien: 'Galien.png',
+  hj_markoth: 'Markoth.png',
+  hj_wingmould: 'Wingmould.png',
+  hj_royal_retainer: 'Royal_Retainer.png',
+  hj_kingsmould: 'Kingsmould.png',
+  hj_sibling: 'Sibling.png',
+  hj_void_tendrils: 'Void_Tendrils.png',
+  hj_hornet: 'Hornet.png',
+  hj_the_hollow_knight: 'Hollow_Knight.png',
+  hj_the_radiance: 'Radiance.png',
+  hj_shade: 'Shade.png',
+  hj_hunters_mark: "Hunter's_Mark.png",
+  hj_grey_prince_zote: 'Grey_Prince_Zote.png',
+  hj_winged_zoteling: 'Winged_Zoteling.png',
+  hj_hopping_zoteling: 'Hopping_Zoteling.png',
+  hj_volatile_zoteling: 'Volatile_Zoteling.png',
+  hj_white_defender: 'White_Defender.png',
+  hj_grimmkin_novice: 'Grimmkin_Novice.png',
+  hj_grimmkin_master: 'Grimmkin_Master.png',
+  hj_grimmkin_nightmare: 'Grimmkin_Nightmare.png',
+  hj_grimm: 'Grimm.png',
+  hj_nightmare_king: 'Nightmare_King.png',
+  hj_seal_of_binding: 'Seal_of_Binding.png',
+  hj_hive_knight: 'Hive_Knight.png',
+  hj_flukemunga: 'Flukemunga.png',
+  hj_pale_lurker: 'Pale_Lurker.png',
+  hj_nailmasters_oro_mato: 'Nailmasters_Oro_&_Mato.png',
+  hj_paintmaster_sheo: 'Paintmaster_Sheo.png',
+  hj_great_nailsage_sly: 'Great_Nailsage_Sly.png',
+  hj_pure_vessel: 'Pure_Vessel.png',
+  hj_void_idol: 'Void_Idol.png',
+  hj_weathered_mask: 'Weathered_Mask.png'
+};
+
+function getItemImage(item) {
+  if (item.image) return item.image;
+  if (item.id && HUNTERS_JOURNAL_IMAGES[item.id]) {
+    return `${JOURNAL_DIR}${HUNTERS_JOURNAL_IMAGES[item.id]}`;
+  }
+  if (item.type && SIDE_COLLECTIBLE_IMAGES[item.type]) {
+    return SIDE_COLLECTIBLE_IMAGES[item.type];
+  }
+  return null;
+}
+
 const views = document.querySelectorAll('.view');
 const navItems = document.querySelectorAll('.nav-item');
 const overallPercentEl = document.getElementById('overall-percent');
@@ -22,6 +252,10 @@ const charmsListEl = document.getElementById('charms-list');
 const collectiblesListEl = document.getElementById('collectibles-list');
 const abilitiesListEl = document.getElementById('abilities-list');
 const dreamsTrialsListEl = document.getElementById('dreams-trials-list');
+const sideCollectiblesListEl = document.getElementById('side-collectibles-list');
+const huntersJournalListEl = document.getElementById('hunters-journal-list');
+
+const NON_112_CATEGORIES = new Set(['side-collectibles', 'hunters-journal']);
 
 // ----- Mobile Extendable Sidebar Drawer -----
 const menuToggleBtn = document.getElementById('menu-toggle');
@@ -84,6 +318,8 @@ function setActiveView(viewId) {
   if (viewId === 'collectibles') renderCollectibles();
   if (viewId === 'abilities') renderAbilities();
   if (viewId === 'dreams-trials') renderDreamsTrials();
+  if (viewId === 'side-collectibles') renderSideCollectibles();
+  if (viewId === 'hunters-journal') renderHuntersJournal();
   if (viewId === 'overview') updateOverviewCards();
 }
 
@@ -143,6 +379,8 @@ function renderAllViews() {
   renderCollectibles();
   renderAbilities();
   renderDreamsTrials();
+  renderSideCollectibles();
+  renderHuntersJournal();
 }
 
 if (profileSelect) {
@@ -166,11 +404,13 @@ async function loadJson(path) {
 }
 
 const categories = {
-  bosses:          { label: 'Bosses',          icon: '⚔', noun: 'bosses',       listEl: bossesListEl,       data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
-  charms:          { label: 'Charms',          icon: '◇', noun: 'charms',       listEl: charmsListEl,       data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
-  collectibles:    { label: 'Collectibles',    icon: '●', noun: 'collectibles', listEl: collectiblesListEl, data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
-  abilities:       { label: 'Abilities',       icon: '↑', noun: 'abilities',    listEl: abilitiesListEl,    data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
-  'dreams-trials': { label: 'Dreams & Trials', icon: '✦', noun: 'challenges',   listEl: dreamsTrialsListEl, data: [], area: 'all', type: 'all', status: 'all', sortByArea: false }
+  bosses:              { label: 'Bosses',           icon: '⚔', noun: 'bosses',       listEl: bossesListEl,           data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
+  charms:              { label: 'Charms',           icon: '◇', noun: 'charms',       listEl: charmsListEl,           data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
+  collectibles:        { label: 'Collectibles',     icon: '●', noun: 'collectibles', listEl: collectiblesListEl,     data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
+  abilities:           { label: 'Abilities',        icon: '↑', noun: 'abilities',    listEl: abilitiesListEl,        data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
+  'dreams-trials':     { label: 'Dreams & Trials',  icon: '✦', noun: 'challenges',   listEl: dreamsTrialsListEl,     data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
+  'side-collectibles': { label: 'Side Collectibles', icon: '🥚', noun: 'side items',   listEl: sideCollectiblesListEl, data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
+  'hunters-journal':   { label: "Hunter's Journal", icon: '📖', noun: 'entries',      listEl: huntersJournalListEl,   data: [], area: 'all', type: 'all', status: 'all', sortByArea: false }
 };
 
 function countsFor112(item) {
@@ -200,6 +440,7 @@ function getCollectibles112Percent() {
 }
 
 function getCategoryPercent(key) {
+  if (NON_112_CATEGORIES.has(key)) return 0;
   if (key === 'collectibles') return getCollectibles112Percent();
   return categories[key].data
     .filter(item => countsFor112(item) && isChecked(item.id))
@@ -210,6 +451,7 @@ function renderChecklist(key) {
   const cat = categories[key];
   if (!cat.listEl) return;
 
+  const isNon112 = NON_112_CATEGORIES.has(key);
   const { done, total } = getProgress(key);
   const earnedPct = getCategoryPercent(key);
   const areas = [...new Set(cat.data.map(i => i.area))].sort();
@@ -235,10 +477,14 @@ function renderChecklist(key) {
 
   const modeClass = `view-${state.displayMode}`;
 
+  const statsText = isNon112
+    ? `${list.filter(i => isChecked(i.id)).length} / ${cat.data.length} collected (0% toward 112%) · showing ${list.length} of ${cat.data.length} ${cat.noun}`
+    : `${done} / ${total} for 112% (+${earnedPct}% earned) · showing ${list.length} of ${cat.data.length} ${cat.noun}`;
+
   let html = `
     <div class="list-header">
       <div class="list-stats">
-        ${done} / ${total} for 112% (+${earnedPct}% earned) · showing ${list.length} of ${cat.data.length} ${cat.noun}
+        ${statsText}
       </div>
       <div class="layout-switcher" role="group" aria-label="Display layout">
         <button class="layout-btn ${state.displayMode === 'list' ? 'active' : ''}" data-layout="list" title="Detailed list view">☰ List</button>
@@ -252,7 +498,7 @@ function renderChecklist(key) {
         <button class="filter-btn ${cat.status==='all'?'active':''}" data-status="all">All</button>
         <button class="filter-btn ${cat.status==='remaining'?'active':''}" data-status="remaining">Remaining</button>
         <button class="filter-btn ${cat.status==='done'?'active':''}" data-status="done">${doneLabel}</button>
-        ${hasBadge ? `<button class="filter-btn ${cat.status==='112'?'active':''}" data-status="112">112% only</button>` : ''}
+        ${hasBadge && !isNon112 ? `<button class="filter-btn ${cat.status==='112'?'active':''}" data-status="112">112% only</button>` : ''}
       </div>
       ${types.length > 0 ? `
       <div class="filter-group">
@@ -290,8 +536,9 @@ function renderChecklist(key) {
     const badge = `<span class="badge-112">${pctText}</span>`;
     const typeTag = item.type ? `<span class="item-type-tag">${item.type}</span>` : '';
     const fallbackIcon = item.icon || cat.icon;
-    const iconHtml = item.image
-      ? `<img src="${item.image}" alt="${item.name}" loading="lazy" onerror="this.outerHTML='${fallbackIcon}'">`
+    const itemImage = getItemImage(item);
+    const iconHtml = itemImage
+      ? `<img src="${itemImage}" alt="${item.name}" loading="lazy" onerror="this.outerHTML='${fallbackIcon}'">`
       : fallbackIcon;
     const wiki = item.wiki
       ? `<a class="wiki-btn" href="${item.wiki}" target="_blank" rel="noopener noreferrer" title="Open ${item.name} on the Hollow Knight wiki">Wiki ↗</a>`
@@ -361,6 +608,8 @@ function renderCharms() { renderChecklist('charms'); }
 function renderCollectibles() { renderChecklist('collectibles'); }
 function renderAbilities() { renderChecklist('abilities'); }
 function renderDreamsTrials() { renderChecklist('dreams-trials'); }
+function renderSideCollectibles() { renderChecklist('side-collectibles'); }
+function renderHuntersJournal() { renderChecklist('hunters-journal'); }
 
 function categoryCard(key) {
   const cat = categories[key];
@@ -368,7 +617,7 @@ function categoryCard(key) {
   const pct = total ? (done / total) * 100 : 0;
   return `
     <div class="category-card" data-goto="${key}">
-      <div class="card-icon">${cat.icon}</div>
+      <div class="card-icon">${renderCategoryIcon(key) || cat.icon}</div>
       <div class="card-info">
         <h3>${cat.label}</h3>
         <div class="card-progress">${done} / ${total || '—'}</div>
@@ -472,13 +721,17 @@ async function init() {
     categories.charms.data,
     categories.collectibles.data,
     categories.abilities.data,
-    categories['dreams-trials'].data
+    categories['dreams-trials'].data,
+    categories['side-collectibles'].data,
+    categories['hunters-journal'].data
   ] = await Promise.all([
     loadJson('data/bosses.json'),
     loadJson('data/charms.json'),
     loadJson('data/collectibles.json'),
     loadJson('data/abilities.json'),
-    loadJson('data/dreams-trials.json')
+    loadJson('data/dreams-trials.json'),
+    loadJson('data/side-collectibles.json'),
+    loadJson('data/hunters-journal.json')
   ]);
   updateOverviewCards();
   updateOverallProgress();
