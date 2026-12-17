@@ -59,12 +59,17 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 - │   ├── charms.json          # All 40 charms
 - │   ├── collectibles.json    # Mask Shards, Vessel Fragments, all 46 Grubs, Pale Ore, Charm Notches
 - │   ├── abilities.json       # Movement, Spells, Spell Upgrades, Nail Arts/Upgrades, Dream Nail, Keys
+- │   ├── side-collectibles.json    # Rancid eggs, Wanderer's Journals, Hallownest Seals, King's Idols, Arcane Eggs
+- │   ├── hunters-journal.json # Hunter's Journal Entries
 - │   └── dreams-trials.json   # Dreamers, Warrior Dreams, DLC bosses, Colosseum Trials, Pantheons
 - ├── assets
 - │   ├── abilities            # Contains icons for abilities
 - │   ├── bosses               # Contains icons for bosses
 - │   ├── charms               # Contains icons for charms
 - │   ├── collectibles         # Contains icons for collectibles
+- │   ├── side-collectibles    # Contains icons for side collectibles
+- │   ├── hunters-journal      # Contains icons for hunter's journal
+- │   ├── category-icons       # Contains icons for category icons
 - │   └── dreams-trials        # Contains icons for dreams & trials
 - └── README.md
 
