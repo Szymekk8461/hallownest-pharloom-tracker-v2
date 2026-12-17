@@ -1490,3 +1490,143 @@ body {
   display: inline-block;
   vertical-align: middle;
 }
+/* ===== Mobile Square Grid Fix (2–3 Squares Per Row on Phones) ===== */
+@media (max-width: 768px) {
+  .item-list.view-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .item-list.view-grid .item-card {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0.75rem;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .item-list.view-grid .item-check {
+    align-self: flex-end;
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 0.75rem;
+  }
+
+  .item-list.view-grid .item-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1.3rem;
+  }
+
+  .item-list.view-grid .item-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .item-list.view-grid .item-info {
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .item-list.view-grid .item-name {
+    font-size: 0.85rem;
+    line-height: 1.25;
+    word-break: break-word;
+  }
+
+  .item-list.view-grid .item-location,
+  .item-list.view-grid .item-meta {
+    display: none;
+  }
+
+  .item-list.view-grid .wiki-btn {
+    margin-left: 0;
+    margin-top: auto;
+    font-size: 0.68rem;
+    padding: 0.22rem 0.45rem;
+  }
+
+  .item-list.view-compact {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .item-list.view-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+}
+@media (max-width: 768px) {
+  /* ===== Extra-Compact List on Phones ===== */
+  .item-list.view-compact {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+
+  .item-list.view-compact .item-card {
+    flex-wrap: nowrap;
+    align-items: center;
+    padding: 0.38rem 0.55rem;
+    gap: 0.45rem;
+    border-radius: 6px;
+  }
+
+  .item-list.view-compact .item-check {
+    width: 1.05rem;
+    height: 1.05rem;
+    font-size: 0.65rem;
+    flex-shrink: 0;
+  }
+
+  .item-list.view-compact .item-icon {
+    width: 1.4rem;
+    height: 1.4rem;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+  }
+
+  .item-list.view-compact .item-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .item-list.view-compact .item-info {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .item-list.view-compact .item-name {
+    font-size: 0.8rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .item-list.view-compact .item-location,
+  .item-list.view-compact .item-meta {
+    display: none;
+  }
+
+  .item-list.view-compact .badge-112 {
+    font-size: 0.62rem;
+    padding: 0.08rem 0.3rem;
+  }
+
+  .item-list.view-compact .wiki-btn {
+    flex-shrink: 0;
+    margin-left: 0;
+    font-size: 0.64rem;
+    padding: 0.16rem 0.38rem;
+  }
+}
