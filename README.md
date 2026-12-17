@@ -77,6 +77,11 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 
 ## Changelog
 
+- v1.6 Phone layout fixes
+   - Fixed squares layout on phones so they would look like actual squares.
+   - Fixed compact list on phones to be more compact.
+   - Added logo on the site.
+
 - v1.5 Hunter's Journal category
    - Added hunter's journal category with all 168 entries with icons.
    - Added new icons for the categories.
