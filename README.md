@@ -14,35 +14,36 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 - Multi-Profile Support — switch between profiles, add new profiles, export/import progress as .json backups, or reset individual profiles
 
 ## Tracked Categories & 112% Breakdown
-- All 112% of Hollow Knight completion is tracked and calculated automatically:
+- All 112% of Hollow Knight completion is tracked and calculated automatically (`17% + 40% + 9% + 25% + 21% = 112%`), with every item displaying its exact percentage mark (`+1%`, `+2%`, `+0.25%`, `+0.33%`, or `0%`):
 
-1. Bosses (data/bosses.json) — 14%
-   - Tracks all 14 main-game bosses required for 112% (1% each) plus optional/Dream boss variants tagged separately.
+1. **Bosses (`data/bosses.json`) — 17%**
+   - **112% Bosses (17%):** Gruz Mother, False Knight, Brooding Mawlek, Hornet Protector, Mantis Lords, Soul Master, Watcher Knight, The Collector, Dung Defender, Broken Vessel, Uumuu, Nosk, Hornet Sentinel, Hive Knight, Traitor Lord, Troupe Master Grimm, and Nightmare King Grimm / Banishment (`+1%` each).
+   - **Optional / Non-112% Bosses (`0%`):** Mini-bosses, The Hollow Knight, The Radiance, and Godhome boss fights (tracked for completion without affecting the 112% counter). Dream Boss rematches and Warrior Dreams live in **Dreams & Trials** rather than duplicated here.
 
-2. Charms (data/charms.json) — 40%
-   - Tracks all 40 charms across Hallownest (1% each), including Fragile/Unbreakable and Kingsoul/Void Heart variants.
+2. **Charms (`data/charms.json`) — 40%**
+   - Tracks all **40** charms across Hallownest (`+1%` each), including Fragile/Unbreakable and Kingsoul/Void Heart variants.
 
-3. Collectibles (data/collectibles.json) — 7%
-   - Mask Shards (16 total — 4%): Every 4 shards collected awards +1%.
-   - Vessel Fragments (9 total — 3%): Every 3 fragments collected awards +1%.
-   - Grubs (46 individual records): All 46 captive Grubs listed individually by area (bonus completion, excluded from 112%).
-   - Pale Ore (6 total) & Charm Notches (8 total): Tracked with type filters (bonus completion, excluded from 112%).
+3. **Collectibles (`data/collectibles.json`) — 9%**
+   - **Mask Shards (16 total — 4%):** Every 4 shards collected awards `+1%` (`+0.25%` per shard).
+   - **Vessel Fragments (9 total — 3%):** Every 3 fragments collected awards `+1%` (`+0.33%` per fragment).
+   - **King's Brand (`+2%`):** Awards `+2%` toward 112%.
+   - **Bonus & Utility Items (`0%`):** Includes the remaining Key Items moved from Abilities & Spells (Lumafly Lantern, Tram Pass, Shopkeeper's Key, Elegant Key, Love Key), all **46** individual Grubs by area, **6** Pale Ore, and **8** Charm Notches with type and area filters.
 
-4. Abilities & Spells (data/abilities.json) — 30%
-   - Movement Abilities & Key Items (14%): Mothwing Cloak, Mantis Claw, Crystal Heart, Monarch Wings, Isma's Tear, Shade Cloak, and King's Brand (2% each), plus optional utility keys (Lumafly Lantern, Tram Pass, Shopkeeper's Key, Elegant Key, Love Key).
-   - Spells & Spell Upgrades (6%): Vengeful Spirit, Desolate Dive, Howling Wraiths, Shade Soul, Descending Dark, and Abyss Shriek (1% each).
-   - Nail Arts (3%): Great Slash, Dash Slash, and Cyclone Slash (1% each).
-   - Nail Upgrades (4%): Sharpened, Channelled, Coiled, and Pure Nail (1% each).
-   - Dream Nail & Seer (3%): Dream Nail, Awoken Dream Nail, and Seer Ascension at 2400 Essence (1% each).
+4. **Abilities & Spells (`data/abilities.json`) — 25%**
+   - **Movement Abilities (12%):** Mothwing Cloak, Mantis Claw, Crystal Heart, Monarch Wings, Isma's Tear, and Shade Cloak (`+2%` each).
+   - **Spells & Spell Upgrades (6%):** Vengeful Spirit, Desolate Dive, Howling Wraiths, Shade Soul, Descending Dark, and Abyss Shriek (`+1%` each).
+   - **Nail Arts (3%):** Great Slash, Dash Slash, and Cyclone Slash (`+1%` each).
+   - **Nail Upgrades (4%):** Sharpened, Channelled, Coiled, and Pure Nail (`+1%` each).
 
-5. Dreams & Trials (data/dreams-trials.json) — 21%
-   - Dreamers (3%): Lurien, Monomon, and Herrah (1% each).
-   - Warrior Dreams (7%): Xero, Gorb, Elder Hu, Marmu, No Eyes, Galien, and Markoth (1% each).
-   - DLC Bosses (3%): Hive Knight, Troupe Master Grimm, and Nightmare King Grimm / Banishment (1% each), plus Grey Prince Zote (optional).
-   - Colosseum of Fools (3%): Trial of the Warrior, Trial of the Conqueror, and Trial of the Fool (1% each).
-   - Godhome Pantheons (4%): Pantheons of the Master, Artist, Sage, and Knight (1% each), plus Pantheon of Hallownest (optional).
+5. **Dreams & Trials (`data/dreams-trials.json`) — 21%**
+   - **Dreamers (3%):** Lurien, Monomon, and Herrah (`+1%` each).
+   - **Warrior Dreams (7%):** Xero, Gorb, Elder Hu, Marmu, No Eyes, Galien, and Markoth (`+1%` each).
+   - **Dream Nail & Seer (3%):** Dream Nail, Awoken Dream Nail, and Seer Ascension at 2400 Essence (`+1%` each).
+   - **Dream Boss Rematches (`0%`):** Failed Champion, Soul Tyrant, White Defender, Lost Kin, and Grey Prince Zote (consolidated here with `0%` direct 112% points).
+   - **Colosseum of Fools (3%):** Trial of the Warrior, Trial of the Conqueror, and Trial of the Fool (`+1%` each).
+   - **Godhome & Pantheons (5%):** Godtuner (`+1%`) and Pantheons of the Master, Artist, Sage, and Knight (`+1%` each), plus Pantheon of Hallownest (`0%`, optional).
 
-6. Map (#view-map)
+6. **Map (`#view-map`)**
    - Embedded interactive Hallownest map with toggleable source switcher (ScriptersWar / Hollow Knight Wiki) and fullscreen launcher.
 
 ## Project Structure
@@ -62,6 +63,12 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 - └── README.md
 
 ## Changelog
+
+- v1.2 Icons and category segregation
+   - Added icons for everything across all categories.
+   - Added exact percentage for every item the boss or items give after collecting or defeating.
+   - Organized the categories so there are no duplicates.
+   - Moved the dream bosses to 'dreams & trials' category.
 
 - v1.1 Styles
    - Changed the styles of the menu animations and transitions.
