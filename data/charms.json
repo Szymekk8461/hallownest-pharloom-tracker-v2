@@ -1,47 +1,362 @@
 [
-  {"id":"wayward_compass","name":"Wayward Compass","location":"Sold by Iselda in Dirtmouth (220 Geo) after meeting Cornifer","area":"Dirtmouth","notches":1,"countsFor112":true,"icon":"🧭","wiki":"https://hollowknight.wiki/w/Wayward_Compass"},
-  {"id":"gathering_swarm","name":"Gathering Swarm","location":"Sold by Sly in Dirtmouth (300 Geo)","area":"Dirtmouth","notches":1,"countsFor112":true,"icon":"🐝","wiki":"https://hollowknight.wiki/w/Gathering_Swarm"},
-  {"id":"stalwart_shell","name":"Stalwart Shell","location":"Sold by Sly in Dirtmouth (200 Geo)","area":"Dirtmouth","notches":2,"countsFor112":true,"icon":"🛡️","wiki":"https://hollowknight.wiki/w/Stalwart_Shell"},
-  {"id":"soul_catcher","name":"Soul Catcher","location":"Ancestral Mound – after defeating Elder Baldur","area":"Forgotten Crossroads","notches":2,"countsFor112":true,"icon":"🔮","wiki":"https://hollowknight.wiki/w/Soul_Catcher"},
-  {"id":"shaman_stone","name":"Shaman Stone","location":"Sold by Salubra in Forgotten Crossroads (220 Geo)","area":"Forgotten Crossroads","notches":3,"countsFor112":true,"icon":"💎","wiki":"https://hollowknight.wiki/w/Shaman_Stone"},
-  {"id":"soul_eater","name":"Soul Eater","location":"Resting Grounds – below the Stag Station (Desolate Dive)","area":"Resting Grounds","notches":4,"countsFor112":true,"icon":"👻","wiki":"https://hollowknight.wiki/w/Soul_Eater"},
-  {"id":"dashmaster","name":"Dashmaster","location":"Fungal Wastes – under a statue south of Mantis Village","area":"Fungal Wastes","notches":2,"countsFor112":true,"icon":"💨","wiki":"https://hollowknight.wiki/w/Dashmaster"},
-  {"id":"sprintmaster","name":"Sprintmaster","location":"Sold by Sly in Dirtmouth (400 Geo) after Shopkeeper's Key","area":"Dirtmouth","notches":1,"countsFor112":true,"icon":"🏃","wiki":"https://hollowknight.wiki/w/Sprintmaster"},
-  {"id":"grubsong","name":"Grubsong","location":"Forgotten Crossroads – Grubfather after rescuing 10 Grubs","area":"Forgotten Crossroads","notches":1,"countsFor112":true,"icon":"🐛","wiki":"https://hollowknight.wiki/w/Grubsong"},
-  {"id":"grubberflys_elegy","name":"Grubberfly's Elegy","location":"Forgotten Crossroads – Grubfather after rescuing all 46 Grubs","area":"Forgotten Crossroads","notches":3,"countsFor112":true,"icon":"🦋","wiki":"https://hollowknight.wiki/w/Grubberfly%27s_Elegy"},
-  {"id":"fragile_heart","name":"Fragile Heart","location":"Sold by Leg Eater in Fungal Wastes (350 Geo)","area":"Fungal Wastes","notches":2,"countsFor112":true,"icon":"❤️","wiki":"https://hollowknight.wiki/w/Fragile_Heart"},
-  {"id":"unbreakable_heart","name":"Unbreakable Heart","location":"Divine in Dirtmouth – feed Fragile Heart","area":"Dirtmouth","notches":2,"countsFor112":false,"icon":"❤️","wiki":"https://hollowknight.wiki/w/Unbreakable_Heart"},
-  {"id":"fragile_greed","name":"Fragile Greed","location":"Sold by Leg Eater in Fungal Wastes (250 Geo)","area":"Fungal Wastes","notches":2,"countsFor112":true,"icon":"💰","wiki":"https://hollowknight.wiki/w/Fragile_Greed"},
-  {"id":"unbreakable_greed","name":"Unbreakable Greed","location":"Divine in Dirtmouth – feed Fragile Greed","area":"Dirtmouth","notches":2,"countsFor112":false,"icon":"💰","wiki":"https://hollowknight.wiki/w/Unbreakable_Greed"},
-  {"id":"fragile_strength","name":"Fragile Strength","location":"Sold by Leg Eater in Fungal Wastes (600 Geo)","area":"Fungal Wastes","notches":3,"countsFor112":true,"icon":"💪","wiki":"https://hollowknight.wiki/w/Fragile_Strength"},
-  {"id":"unbreakable_strength","name":"Unbreakable Strength","location":"Divine in Dirtmouth – feed Fragile Strength","area":"Dirtmouth","notches":3,"countsFor112":false,"icon":"💪","wiki":"https://hollowknight.wiki/w/Unbreakable_Strength"},
-  {"id":"spell_twister","name":"Spell Twister","location":"Soul Sanctum – upper area in City of Tears","area":"City of Tears","notches":2,"countsFor112":true,"icon":"🌀","wiki":"https://hollowknight.wiki/w/Spell_Twister"},
-  {"id":"steady_body","name":"Steady Body","location":"Sold by Salubra in Forgotten Crossroads (120 Geo)","area":"Forgotten Crossroads","notches":1,"countsFor112":true,"icon":"🧍","wiki":"https://hollowknight.wiki/w/Steady_Body"},
-  {"id":"heavy_blow","name":"Heavy Blow","location":"Sold by Sly in Dirtmouth (350 Geo) after Shopkeeper's Key","area":"Dirtmouth","notches":2,"countsFor112":true,"icon":"🔨","wiki":"https://hollowknight.wiki/w/Heavy_Blow"},
-  {"id":"quick_slash","name":"Quick Slash","location":"Kingdom's Edge – hidden room requiring Monarch Wings + Crystal Heart","area":"Kingdom's Edge","notches":3,"countsFor112":true,"icon":"⚔️","wiki":"https://hollowknight.wiki/w/Quick_Slash"},
-  {"id":"longnail","name":"Longnail","location":"Sold by Salubra in Forgotten Crossroads (300 Geo)","area":"Forgotten Crossroads","notches":2,"countsFor112":true,"icon":"🗡️","wiki":"https://hollowknight.wiki/w/Longnail"},
-  {"id":"mark_of_pride","name":"Mark of Pride","location":"Mantis Village – after defeating Mantis Lords","area":"Fungal Wastes","notches":3,"countsFor112":true,"icon":"🏅","wiki":"https://hollowknight.wiki/w/Mark_of_Pride"},
-  {"id":"fury_of_the_fallen","name":"Fury of the Fallen","location":"King's Pass – nail bounce across spikes","area":"King's Pass","notches":2,"countsFor112":true,"icon":"🔥","wiki":"https://hollowknight.wiki/w/Fury_of_the_Fallen"},
-  {"id":"thorns_of_agony","name":"Thorns of Agony","location":"Greenpath – thorny maze area","area":"Greenpath","notches":1,"countsFor112":true,"icon":"🌵","wiki":"https://hollowknight.wiki/w/Thorns_of_Agony"},
-  {"id":"baldur_shell","name":"Baldur Shell","location":"Howling Cliffs – left of the main path","area":"Howling Cliffs","notches":2,"countsFor112":true,"icon":"🐢","wiki":"https://hollowknight.wiki/w/Baldur_Shell"},
-  {"id":"flukenest","name":"Flukenest","location":"Royal Waterways – defeat Flukemarm","area":"Royal Waterways","notches":3,"countsFor112":true,"icon":"🪱","wiki":"https://hollowknight.wiki/w/Flukenest"},
-  {"id":"defenders_crest","name":"Defender's Crest","location":"Royal Waterways – defeat Dung Defender","area":"Royal Waterways","notches":1,"countsFor112":true,"icon":"🪲","wiki":"https://hollowknight.wiki/w/Defender%27s_Crest"},
-  {"id":"glowing_womb","name":"Glowing Womb","location":"Forgotten Crossroads – after Crystal Peak return path","area":"Forgotten Crossroads","notches":2,"countsFor112":true,"icon":"🥚","wiki":"https://hollowknight.wiki/w/Glowing_Womb"},
-  {"id":"quick_focus","name":"Quick Focus","location":"Sold by Salubra in Forgotten Crossroads (800 Geo)","area":"Forgotten Crossroads","notches":3,"countsFor112":true,"icon":"⏱️","wiki":"https://hollowknight.wiki/w/Quick_Focus"},
-  {"id":"deep_focus","name":"Deep Focus","location":"Crystal Peak – crystal heart required path","area":"Crystal Peak","notches":4,"countsFor112":true,"icon":"💠","wiki":"https://hollowknight.wiki/w/Deep_Focus"},
-  {"id":"lifeblood_heart","name":"Lifeblood Heart","location":"Sold by Salubra in Forgotten Crossroads (250 Geo)","area":"Forgotten Crossroads","notches":2,"countsFor112":true,"icon":"💙","wiki":"https://hollowknight.wiki/w/Lifeblood_Heart"},
-  {"id":"lifeblood_core","name":"Lifeblood Core","location":"The Abyss – Lifeblood room (15+ Lifeblood masks)","area":"The Abyss","notches":3,"countsFor112":true,"icon":"💙","wiki":"https://hollowknight.wiki/w/Lifeblood_Core"},
-  {"id":"jonis_blessing","name":"Joni's Blessing","location":"Howling Cliffs – Joni's Repose","area":"Howling Cliffs","notches":4,"countsFor112":true,"icon":"🦋","wiki":"https://hollowknight.wiki/w/Joni%27s_Blessing"},
-  {"id":"hiveblood","name":"Hiveblood","location":"The Hive – after defeating Hive Knight","area":"The Hive","notches":2,"countsFor112":true,"icon":"🐝","wiki":"https://hollowknight.wiki/w/Hiveblood"},
-  {"id":"spore_shroom","name":"Spore Shroom","location":"Fungal Wastes – near the entrance to Deepnest","area":"Fungal Wastes","notches":1,"countsFor112":true,"icon":"🍄","wiki":"https://hollowknight.wiki/w/Spore_Shroom"},
-  {"id":"sharp_shadow","name":"Sharp Shadow","location":"Deepnest – near the Hot Spring, requires Shade Cloak","area":"Deepnest","notches":2,"countsFor112":true,"icon":"🌑","wiki":"https://hollowknight.wiki/w/Sharp_Shadow"},
-  {"id":"shape_of_unn","name":"Shape of Unn","location":"Greenpath – Lake of Unn area (Isma's Tear)","area":"Greenpath","notches":2,"countsFor112":true,"icon":"🐌","wiki":"https://hollowknight.wiki/w/Shape_of_Unn"},
-  {"id":"nailmasters_glory","name":"Nailmaster's Glory","location":"Sly in Dirtmouth – after learning all three Nail Arts","area":"Dirtmouth","notches":1,"countsFor112":true,"icon":"⚔️","wiki":"https://hollowknight.wiki/w/Nailmaster%27s_Glory"},
-  {"id":"weaversong","name":"Weaversong","location":"Weaver's Den in Deepnest","area":"Deepnest","notches":2,"countsFor112":true,"icon":"🕸️","wiki":"https://hollowknight.wiki/w/Weaversong"},
-  {"id":"dream_wielder","name":"Dream Wielder","location":"Resting Grounds – Seer after collecting 500 Essence","area":"Resting Grounds","notches":1,"countsFor112":true,"icon":"✨","wiki":"https://hollowknight.wiki/w/Dream_Wielder"},
-  {"id":"dreamshield","name":"Dreamshield","location":"Resting Grounds – left of the Seer","area":"Resting Grounds","notches":3,"countsFor112":true,"icon":"🛡️","wiki":"https://hollowknight.wiki/w/Dreamshield"},
-  {"id":"grimmchild","name":"Grimmchild","location":"Dirtmouth – Grimm Troupe tent after lighting the lantern","area":"Dirtmouth","notches":2,"countsFor112":true,"icon":"🔥","wiki":"https://hollowknight.wiki/w/Grimmchild"},
-  {"id":"carefree_melody","name":"Carefree Melody","location":"Dirtmouth – Nymm after banishing the Grimm Troupe","area":"Dirtmouth","notches":3,"countsFor112":false,"icon":"🎵","wiki":"https://hollowknight.wiki/w/Carefree_Melody"},
-  {"id":"kingsoul","name":"Kingsoul","location":"Combine White Fragments from White Lady + Pale King","area":"White Palace","notches":5,"countsFor112":true,"icon":"👑","wiki":"https://hollowknight.wiki/w/Kingsoul"},
-  {"id":"void_heart","name":"Void Heart","location":"Birthplace in the Abyss – upgrades from Kingsoul","area":"The Abyss","notches":0,"countsFor112":false,"icon":"🖤","wiki":"https://hollowknight.wiki/w/Void_Heart"}
+ {
+  "id": "wayward_compass",
+  "name": "Wayward Compass",
+  "location": "Sold by Iselda in Dirtmouth.",
+  "area": "Dirtmouth",
+  "icon": "◇",
+  "image": "assets/charms/Wayward_Compass.png",
+  "wiki": "https://hollowknight.wiki/w/Wayward_Compass"
+ },
+ {
+  "id": "gathering_swarm",
+  "name": "Gathering Swarm",
+  "location": "Sold by Sly in Dirtmouth.",
+  "area": "Dirtmouth",
+  "icon": "◇",
+  "image": "assets/charms/Gathering_Swarm.png",
+  "wiki": "https://hollowknight.wiki/w/Gathering_Swarm"
+ },
+ {
+  "id": "stalwart_shell",
+  "name": "Stalwart Shell",
+  "location": "Sold by Sly in Dirtmouth.",
+  "area": "Dirtmouth",
+  "icon": "◇",
+  "image": "assets/charms/Stalwart_Shell.png",
+  "wiki": "https://hollowknight.wiki/w/Stalwart_Shell"
+ },
+ {
+  "id": "soul_catcher",
+  "name": "Soul Catcher",
+  "location": "Ancestral Mound, west of Elder Baldur.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Soul_Catcher.png",
+  "wiki": "https://hollowknight.wiki/w/Soul_Catcher"
+ },
+ {
+  "id": "shaman_stone",
+  "name": "Shaman Stone",
+  "location": "Sold by Salubra in the Forgotten Crossroads.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Shaman_Stone.png",
+  "wiki": "https://hollowknight.wiki/w/Shaman_Stone"
+ },
+ {
+  "id": "soul_eater",
+  "name": "Soul Eater",
+  "location": "Resting Grounds. Requires Desolate Dive.",
+  "area": "Resting Grounds",
+  "icon": "◇",
+  "image": "assets/charms/Soul_Eater.png",
+  "wiki": "https://hollowknight.wiki/w/Soul_Eater"
+ },
+ {
+  "id": "dashmaster",
+  "name": "Dashmaster",
+  "location": "Fungal Wastes, south of Mantis Village.",
+  "area": "Fungal Wastes",
+  "icon": "◇",
+  "image": "assets/charms/Dashmaster.png",
+  "wiki": "https://hollowknight.wiki/w/Dashmaster"
+ },
+ {
+  "id": "sprintmaster",
+  "name": "Sprintmaster",
+  "location": "Sold by Sly. Requires Shopkeeper's Key.",
+  "area": "Dirtmouth",
+  "icon": "◇",
+  "image": "assets/charms/Sprintmaster.png",
+  "wiki": "https://hollowknight.wiki/w/Sprintmaster"
+ },
+ {
+  "id": "grubsong",
+  "name": "Grubsong",
+  "location": "Reward from the Grubfather for freeing 10 Grubs.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Grubsong.png",
+  "wiki": "https://hollowknight.wiki/w/Grubsong"
+ },
+ {
+  "id": "grubberflys_elegy",
+  "name": "Grubberfly's Elegy",
+  "location": "Reward from the Grubfather for freeing all Grubs.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Grubberfly's_Elegy.png",
+  "wiki": "https://hollowknight.wiki/w/Grubberfly's_Elegy"
+ },
+ {
+  "id": "fragile_heart",
+  "name": "Fragile Heart",
+  "location": "Sold by Leg Eater. Upgrades to Unbreakable Heart via Divine.",
+  "area": "Fungal Wastes",
+  "icon": "◇",
+  "image": "assets/charms/Fragile_Heart.png",
+  "wiki": "https://hollowknight.wiki/w/Fragile_Heart"
+ },
+ {
+  "id": "fragile_greed",
+  "name": "Fragile Greed",
+  "location": "Sold by Leg Eater. Upgrades to Unbreakable Greed via Divine.",
+  "area": "Fungal Wastes",
+  "icon": "◇",
+  "image": "assets/charms/Fragile_Greed.png",
+  "wiki": "https://hollowknight.wiki/w/Fragile_Greed"
+ },
+ {
+  "id": "fragile_strength",
+  "name": "Fragile Strength",
+  "location": "Sold by Leg Eater. Upgrades to Unbreakable Strength via Divine.",
+  "area": "Fungal Wastes",
+  "icon": "◇",
+  "image": "assets/charms/Fragile_Strength.png",
+  "wiki": "https://hollowknight.wiki/w/Fragile_Strength"
+ },
+ {
+  "id": "spell_twister",
+  "name": "Spell Twister",
+  "location": "Soul Sanctum, in the room before Soul Master.",
+  "area": "City of Tears",
+  "icon": "◇",
+  "image": "assets/charms/Spell_Twister.png",
+  "wiki": "https://hollowknight.wiki/w/Spell_Twister"
+ },
+ {
+  "id": "steady_body",
+  "name": "Steady Body",
+  "location": "Sold by Salubra in the Forgotten Crossroads.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Steady_Body.png",
+  "wiki": "https://hollowknight.wiki/w/Steady_Body"
+ },
+ {
+  "id": "heavy_blow",
+  "name": "Heavy Blow",
+  "location": "Sold by Sly. Requires Shopkeeper's Key.",
+  "area": "Dirtmouth",
+  "icon": "◇",
+  "image": "assets/charms/Heavy_Blow.png",
+  "wiki": "https://hollowknight.wiki/w/Heavy_Blow"
+ },
+ {
+  "id": "quick_slash",
+  "name": "Quick Slash",
+  "location": "Kingdom's Edge, south of Oro's hut.",
+  "area": "Kingdom's Edge",
+  "icon": "◇",
+  "image": "assets/charms/Quick_Slash.png",
+  "wiki": "https://hollowknight.wiki/w/Quick_Slash"
+ },
+ {
+  "id": "longnail",
+  "name": "Longnail",
+  "location": "Sold by Salubra in the Forgotten Crossroads.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Longnail.png",
+  "wiki": "https://hollowknight.wiki/w/Longnail"
+ },
+ {
+  "id": "mark_of_pride",
+  "name": "Mark of Pride",
+  "location": "Mantis Village, northeast of the Mantis Lords room. Requires defeating the Mantis Lords.",
+  "area": "Fungal Wastes",
+  "icon": "◇",
+  "image": "assets/charms/Mark_of_Pride.png",
+  "wiki": "https://hollowknight.wiki/w/Mark_of_Pride"
+ },
+ {
+  "id": "fury_of_the_fallen",
+  "name": "Fury of the Fallen",
+  "location": "King's Pass, east of the starting room.",
+  "area": "King's Pass",
+  "icon": "◇",
+  "image": "assets/charms/Fury_of_the_Fallen.png",
+  "wiki": "https://hollowknight.wiki/w/Fury_of_the_Fallen"
+ },
+ {
+  "id": "thorns_of_agony",
+  "name": "Thorns of Agony",
+  "location": "Greenpath, middle of the area. Requires Mothwing Cloak.",
+  "area": "Greenpath",
+  "icon": "◇",
+  "image": "assets/charms/Thorns_of_Agony.png",
+  "wiki": "https://hollowknight.wiki/w/Thorns_of_Agony"
+ },
+ {
+  "id": "baldur_shell",
+  "name": "Baldur Shell",
+  "location": "Howling Cliffs, in a chest to the south.",
+  "area": "Howling Cliffs",
+  "icon": "◇",
+  "image": "assets/charms/Baldur_Shell.png",
+  "wiki": "https://hollowknight.wiki/w/Baldur_Shell"
+ },
+ {
+  "id": "flukenest",
+  "name": "Flukenest",
+  "location": "Dropped by Flukemarm.",
+  "area": "Royal Waterways",
+  "icon": "◇",
+  "image": "assets/charms/Flukenest.png",
+  "wiki": "https://hollowknight.wiki/w/Flukenest"
+ },
+ {
+  "id": "defenders_crest",
+  "name": "Defender's Crest",
+  "location": "Dropped by Dung Defender.",
+  "area": "Royal Waterways",
+  "icon": "◇",
+  "image": "assets/charms/Defender's_Crest.png",
+  "wiki": "https://hollowknight.wiki/w/Defender's_Crest"
+ },
+ {
+  "id": "glowing_womb",
+  "name": "Glowing Womb",
+  "location": "East of the False Knight. Requires Crystal Heart.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Glowing_Womb.png",
+  "wiki": "https://hollowknight.wiki/w/Glowing_Womb"
+ },
+ {
+  "id": "quick_focus",
+  "name": "Quick Focus",
+  "location": "Sold by Salubra in the Forgotten Crossroads.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Quick_Focus.png",
+  "wiki": "https://hollowknight.wiki/w/Quick_Focus"
+ },
+ {
+  "id": "deep_focus",
+  "name": "Deep Focus",
+  "location": "Crystal Peak, south of Cornifer. Requires Crystal Heart.",
+  "area": "Crystal Peak",
+  "icon": "◇",
+  "image": "assets/charms/Deep_Focus.png",
+  "wiki": "https://hollowknight.wiki/w/Deep_Focus"
+ },
+ {
+  "id": "lifeblood_heart",
+  "name": "Lifeblood Heart",
+  "location": "Sold by Salubra in the Forgotten Crossroads.",
+  "area": "Forgotten Crossroads",
+  "icon": "◇",
+  "image": "assets/charms/Lifeblood_Heart.png",
+  "wiki": "https://hollowknight.wiki/w/Lifeblood_Heart"
+ },
+ {
+  "id": "lifeblood_core",
+  "name": "Lifeblood Core",
+  "location": "The Abyss, on the west wall. Requires 14 Lifeblood masks (15 with Joni's Blessing equipped).",
+  "area": "The Abyss",
+  "icon": "◇",
+  "image": "assets/charms/Lifeblood_Core.png",
+  "wiki": "https://hollowknight.wiki/w/Lifeblood_Core"
+ },
+ {
+  "id": "jonis_blessing",
+  "name": "Joni's Blessing",
+  "location": "Joni's Repose.",
+  "area": "Joni's Repose",
+  "icon": "◇",
+  "image": "assets/charms/Joni's_Blessing.png",
+  "wiki": "https://hollowknight.wiki/w/Joni's_Blessing"
+ },
+ {
+  "id": "hiveblood",
+  "name": "Hiveblood",
+  "location": "The Hive. Requires defeating the Hive Knight.",
+  "area": "The Hive",
+  "icon": "◇",
+  "image": "assets/charms/Hiveblood.png",
+  "wiki": "https://hollowknight.wiki/w/Hiveblood"
+ },
+ {
+  "id": "spore_shroom",
+  "name": "Spore Shroom",
+  "location": "Fungal Wastes, west end, near the entrance to Queen's Gardens.",
+  "area": "Fungal Wastes",
+  "icon": "◇",
+  "image": "assets/charms/Spore_Shroom.png",
+  "wiki": "https://hollowknight.wiki/w/Spore_Shroom"
+ },
+ {
+  "id": "sharp_shadow",
+  "name": "Sharp Shadow",
+  "location": "Deepnest, southeast of the Hot Spring. Requires Shade Cloak.",
+  "area": "Deepnest",
+  "icon": "◇",
+  "image": "assets/charms/Sharp_Shadow.png",
+  "wiki": "https://hollowknight.wiki/w/Sharp_Shadow"
+ },
+ {
+  "id": "shape_of_unn",
+  "name": "Shape of Unn",
+  "location": "Lake of Unn. Requires Isma's Tear.",
+  "area": "Greenpath",
+  "icon": "◇",
+  "image": "assets/charms/Shape_of_Unn.png",
+  "wiki": "https://hollowknight.wiki/w/Shape_of_Unn"
+ },
+ {
+  "id": "nailmasters_glory",
+  "name": "Nailmaster's Glory",
+  "location": "Given by Sly after learning all 3 Nail Arts.",
+  "area": "Dirtmouth",
+  "icon": "◇",
+  "image": "assets/charms/Nailmaster's_Glory.png",
+  "wiki": "https://hollowknight.wiki/w/Nailmaster's_Glory"
+ },
+ {
+  "id": "weaversong",
+  "name": "Weaversong",
+  "location": "Weavers' Den.",
+  "area": "Deepnest",
+  "icon": "◇",
+  "image": "assets/charms/Weaversong.png",
+  "wiki": "https://hollowknight.wiki/w/Weaversong"
+ },
+ {
+  "id": "dream_wielder",
+  "name": "Dream Wielder",
+  "location": "Given by the Seer for gathering 500 Essence.",
+  "area": "Resting Grounds",
+  "icon": "◇",
+  "image": "assets/charms/Dream_Wielder.png",
+  "wiki": "https://hollowknight.wiki/w/Dream_Wielder"
+ },
+ {
+  "id": "dreamshield",
+  "name": "Dreamshield",
+  "location": "Resting Grounds, south of the Seer.",
+  "area": "Resting Grounds",
+  "icon": "◇",
+  "image": "assets/charms/Dreamshield.png",
+  "wiki": "https://hollowknight.wiki/w/Dreamshield"
+ },
+ {
+  "id": "grimmchild",
+  "name": "Grimmchild",
+  "location": "Grimm Troupe tent in Dirtmouth. Upgrades to Carefree Melody after banishing Grimm.",
+  "area": "Dirtmouth",
+  "icon": "◇",
+  "image": "assets/charms/Grimmchild.png",
+  "wiki": "https://hollowknight.wiki/w/Grimmchild"
+ },
+ {
+  "id": "kingsoul",
+  "name": "Kingsoul",
+  "location": "One half from the White Lady, one half at the end of the White Palace. Becomes Void Heart at the Birthplace.",
+  "area": "White Palace",
+  "icon": "◇",
+  "image": "assets/charms/Kingsoul.png",
+  "wiki": "https://hollowknight.wiki/w/Kingsoul"
+ }
 ]

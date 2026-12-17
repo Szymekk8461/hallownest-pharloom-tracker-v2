@@ -6,7 +6,9 @@
     "location": "Top of Watcher's Spire in City of Tears (guarded by Watcher Knights).",
     "area": "City of Tears",
     "countsFor112": true,
+    "percent": 1,
     "icon": "👁️",
+    "image": "assets/dreams-trials/Lurien.png",
     "wiki": "https://hollowknight.wiki/w/Lurien_the_Watcher"
   },
   {
@@ -16,7 +18,9 @@
     "location": "Teacher's Archives in Fog Canyon (guarded by Uumuu).",
     "area": "Fog Canyon",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🪼",
+    "image": "assets/dreams-trials/Monomon.png",
     "wiki": "https://hollowknight.wiki/w/Monomon_the_Teacher"
   },
   {
@@ -26,10 +30,11 @@
     "location": "Deep inside Beast's Den in Distant Village.",
     "area": "Deepnest",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🕷️",
+    "image": "assets/dreams-trials/Herrah.png",
     "wiki": "https://hollowknight.wiki/w/Herrah_the_Beast"
   },
-
   {
     "id": "warrior_xero",
     "name": "Xero (Warrior Dream)",
@@ -37,7 +42,9 @@
     "location": "Warrior's Grave in Resting Grounds (100 Essence).",
     "area": "Resting Grounds",
     "countsFor112": true,
+    "percent": 1,
     "icon": "⚔️",
+    "image": "assets/dreams-trials/Xero_Icon.png",
     "wiki": "https://hollowknight.wiki/w/Xero"
   },
   {
@@ -47,7 +54,9 @@
     "location": "Warrior's Grave at the summit of Howling Cliffs (100 Essence).",
     "area": "Howling Cliffs",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🧠",
+    "image": "assets/dreams-trials/Gorb_Icon.png",
     "wiki": "https://hollowknight.wiki/w/Gorb"
   },
   {
@@ -57,7 +66,9 @@
     "location": "Warrior's Grave in eastern Fungal Wastes (100 Essence).",
     "area": "Fungal Wastes",
     "countsFor112": true,
+    "percent": 1,
     "icon": "⭕",
+    "image": "assets/dreams-trials/Elder_Hu_Icon.png",
     "wiki": "https://hollowknight.wiki/w/Elder_Hu"
   },
   {
@@ -67,7 +78,9 @@
     "location": "Warrior's Grave near the Stag Station in Queen's Gardens (150 Essence).",
     "area": "Queen's Gardens",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🐛",
+    "image": "assets/dreams-trials/Marmu_Icon.png",
     "wiki": "https://hollowknight.wiki/w/Marmu"
   },
   {
@@ -77,7 +90,9 @@
     "location": "Warrior's Grave inside Stone Sanctuary in Greenpath (200 Essence).",
     "area": "Greenpath",
     "countsFor112": true,
+    "percent": 1,
     "icon": "👻",
+    "image": "assets/dreams-trials/No_Eyes_Icon.png",
     "wiki": "https://hollowknight.wiki/w/No_Eyes"
   },
   {
@@ -87,7 +102,9 @@
     "location": "Warrior's Grave northwest of the Failed Tramway in Deepnest (200 Essence).",
     "area": "Deepnest",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🌀",
+    "image": "assets/dreams-trials/Galien_Icon.png",
     "wiki": "https://hollowknight.wiki/w/Galien"
   },
   {
@@ -97,51 +114,107 @@
     "location": "Warrior's Grave in eastern Kingdom's Edge; requires Shade Cloak (250 Essence).",
     "area": "Kingdom's Edge",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🛡️",
+    "image": "assets/dreams-trials/Markoth_Icon.png",
     "wiki": "https://hollowknight.wiki/w/Markoth"
   },
-
   {
-    "id": "dlc_hive_knight",
-    "name": "Hive Knight",
-    "type": "DLC Boss",
-    "location": "Deep inside The Hive (Lifeblood DLC).",
-    "area": "The Hive",
-    "countsFor112": true,
-    "icon": "🐝",
-    "wiki": "https://hollowknight.wiki/w/Hive_Knight"
+    "id": "dream_failed_champion",
+    "name": "Failed Champion (Dream Boss)",
+    "type": "Dream Boss",
+    "location": "Forgotten Crossroads – Dream Nail False Knight's corpse (300 Essence; counts toward Seer Ascension).",
+    "area": "Forgotten Crossroads",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🛡️",
+    "image": "assets/bosses/Failed_Champion_Icon.png",
+    "wiki": "https://hollowknight.wiki/w/Failed_Champion"
   },
   {
-    "id": "dlc_troupe_master_grimm",
-    "name": "Troupe Master Grimm",
-    "type": "DLC Boss",
-    "location": "Grimm Troupe tent in Dirtmouth after collecting the second set of flames.",
-    "area": "Dirtmouth",
-    "countsFor112": true,
-    "icon": "🔥",
-    "wiki": "https://hollowknight.wiki/w/Troupe_Master_Grimm"
+    "id": "dream_soul_tyrant",
+    "name": "Soul Tyrant (Dream Boss)",
+    "type": "Dream Boss",
+    "location": "City of Tears – Dream Nail Soul Master's corpse (300 Essence; counts toward Seer Ascension).",
+    "area": "City of Tears",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "👻",
+    "image": "assets/bosses/Soul_Tyrant_Icon.png",
+    "wiki": "https://hollowknight.wiki/w/Soul_Tyrant"
   },
   {
-    "id": "dlc_nightmare_king_grimm",
-    "name": "Nightmare King Grimm (or Banishment)",
-    "type": "DLC Boss",
-    "location": "Complete the Grimm Troupe ritual in Dirtmouth or banish the Troupe with Brumm.",
-    "area": "Dirtmouth",
-    "countsFor112": true,
-    "icon": "🦇",
-    "wiki": "https://hollowknight.wiki/w/Nightmare_King_Grimm"
+    "id": "dream_white_defender",
+    "name": "White Defender (Dream Boss)",
+    "type": "Dream Boss",
+    "location": "Royal Waterways – Dream Nail Dung Defender's statue (300 Essence; counts toward Seer Ascension).",
+    "area": "Royal Waterways",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🪲",
+    "image": "assets/bosses/White_Defender_Icon.png",
+    "wiki": "https://hollowknight.wiki/w/White_Defender"
   },
   {
-    "id": "dlc_grey_prince_zote",
-    "name": "Grey Prince Zote",
-    "type": "DLC Boss",
-    "location": "Statue beneath Bretta's house in Dirtmouth (optional — not required for 112%).",
+    "id": "dream_lost_kin",
+    "name": "Lost Kin (Dream Boss)",
+    "type": "Dream Boss",
+    "location": "Ancient Basin – Dream Nail Broken Vessel's corpse (400 Essence; counts toward Seer Ascension).",
+    "area": "Ancient Basin",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🖤",
+    "image": "assets/bosses/Lost_Kin_Icon.png",
+    "wiki": "https://hollowknight.wiki/w/Lost_Kin"
+  },
+  {
+    "id": "dream_grey_prince_zote",
+    "name": "Grey Prince Zote (Dream Boss)",
+    "type": "Dream Boss",
+    "location": "Dirtmouth – Dream Nail Zote's statue in Bretta's house (300 Essence; counts toward Seer Ascension).",
     "area": "Dirtmouth",
     "countsFor112": false,
+    "percent": 0,
     "icon": "👑",
+    "image": "assets/dreams-trials/Grey_Prince_Zote_Circle.png",
     "wiki": "https://hollowknight.wiki/w/Grey_Prince_Zote"
   },
-
+  {
+    "id": "dream_nail",
+    "name": "Dream Nail",
+    "type": "Dream Nail",
+    "location": "Given by the Seer in Resting Grounds after inspecting the Dreamers memorial.",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "💠",
+    "image": "assets/abilities/Dream_Nail_Art_2.png",
+    "wiki": "https://hollowknight.wiki/w/Dream_Nail"
+  },
+  {
+    "id": "awoken_dream_nail",
+    "name": "Awoken Dream Nail",
+    "type": "Dream Nail",
+    "location": "Given by the Seer in Resting Grounds after gathering 1800 Essence (grants access to White Palace).",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "🌟",
+    "image": "assets/abilities/Awoken_Dream_Nail_Art.png",
+    "wiki": "https://hollowknight.wiki/w/Dream_Nail#Awoken_Dream_Nail"
+  },
+  {
+    "id": "seer_ascension",
+    "name": "Seer Ascension (2400 Essence)",
+    "type": "Seer",
+    "location": "Speak to the Seer in Resting Grounds after gathering 2400 Essence.",
+    "area": "Resting Grounds",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "🕊️",
+    "image": "assets/abilities/Seer.png",
+    "wiki": "https://hollowknight.wiki/w/Seer"
+  },
   {
     "id": "trial_warrior",
     "name": "Trial of the Warrior",
@@ -149,7 +222,9 @@
     "location": "First trial in the Colosseum of Fools at the top of Kingdom's Edge (100 Geo entry).",
     "area": "Colosseum of Fools",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🥉",
+    "image": "assets/dreams-trials/Trial_of_the_Warrior.png",
     "wiki": "https://hollowknight.wiki/w/Trial_of_the_Warrior"
   },
   {
@@ -159,7 +234,9 @@
     "location": "Second trial in the Colosseum of Fools (450 Geo entry).",
     "area": "Colosseum of Fools",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🥈",
+    "image": "assets/dreams-trials/Trial_of_the_Conqueror.png",
     "wiki": "https://hollowknight.wiki/w/Trial_of_the_Conqueror"
   },
   {
@@ -169,10 +246,23 @@
     "location": "Final trial in the Colosseum of Fools (800 Geo entry).",
     "area": "Colosseum of Fools",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🥇",
+    "image": "assets/dreams-trials/Trial_of_the_Fool.png",
     "wiki": "https://hollowknight.wiki/w/Trial_of_the_Fool"
   },
-
+  {
+    "id": "godtuner",
+    "name": "Godtuner",
+    "type": "Pantheon",
+    "location": "Found inside the Godseeker's cocoon in the Junk Pit (Royal Waterways).",
+    "area": "Godhome",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "🔔",
+    "image": "assets/dreams-trials/Godtuner.png",
+    "wiki": "https://hollowknight.wiki/w/Godtuner"
+  },
   {
     "id": "pantheon_master",
     "name": "Pantheon of the Master",
@@ -180,7 +270,9 @@
     "location": "First Pantheon in Godhome (Junk Pit in Royal Waterways; requires Simple Key).",
     "area": "Godhome",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🏛️",
+    "image": "assets/dreams-trials/Pantheon_of_the_Master.png",
     "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Master"
   },
   {
@@ -190,7 +282,9 @@
     "location": "Second Pantheon in Godhome.",
     "area": "Godhome",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🎨",
+    "image": "assets/dreams-trials/Pantheon_of_the_Artist.png",
     "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Artist"
   },
   {
@@ -200,7 +294,9 @@
     "location": "Third Pantheon in Godhome.",
     "area": "Godhome",
     "countsFor112": true,
+    "percent": 1,
     "icon": "⚔️",
+    "image": "assets/dreams-trials/Pantheon_of_the_Sage.png",
     "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Sage"
   },
   {
@@ -210,7 +306,9 @@
     "location": "Fourth Pantheon in Godhome (unlocked after completing the first three Pantheons).",
     "area": "Godhome",
     "countsFor112": true,
+    "percent": 1,
     "icon": "🖤",
+    "image": "assets/dreams-trials/Pantheon_of_the_Knight.png",
     "wiki": "https://hollowknight.wiki/w/Pantheon_of_the_Knight"
   },
   {
@@ -220,7 +318,9 @@
     "location": "Fifth Pantheon above Godhome (optional ultimate challenge — not required for 112%).",
     "area": "Godhome",
     "countsFor112": false,
+    "percent": 0,
     "icon": "☀️",
+    "image": "assets/dreams-trials/Pantheon_of_Hallownest.png",
     "wiki": "https://hollowknight.wiki/w/Pantheon_of_Hallownest"
   }
 ]
