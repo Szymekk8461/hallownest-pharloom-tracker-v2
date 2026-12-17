@@ -14,8 +14,13 @@
     <!-- Top Header -->
     <header class="header">
       <div class="header-left">
-        <h1 class="logo">Hallownest Tracker</h1>
-        <span class="subtitle">112% Completion</span>
+        <div class="header-brand-row">
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+          <div>
+            <h1 class="logo">Hallownest Tracker</h1>
+            <span class="subtitle">112% Completion</span>
+          </div>
+        </div>
       </div>
       <div class="header-center">
         <div class="overall-progress">
@@ -37,6 +42,9 @@
     </header>
 
     <div class="main-layout">
+      <!-- Backdrop for mobile drawer -->
+      <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
       <!-- Sidebar -->
       <aside class="sidebar" id="sidebar">
         <nav class="nav">
@@ -76,14 +84,14 @@
         <section class="view active" id="view-overview">
           <h2 class="view-title">Overview</h2>
           <p class="view-desc">Track your progress toward 112% completion across all categories.</p>
-          
+
           <div class="category-grid" id="category-grid">
             <!-- Category cards will be injected by JS -->
             <div class="category-card placeholder">
               <div class="card-icon">⚔</div>
               <div class="card-info">
                 <h3>Bosses</h3>
-                <div class="card-progress">0 / 14</div>
+                <div class="card-progress">0 / 17</div>
                 <div class="mini-bar"><div class="mini-fill" style="width:0%"></div></div>
               </div>
             </div>
@@ -107,19 +115,27 @@
               <div class="card-icon">↑</div>
               <div class="card-info">
                 <h3>Abilities</h3>
-                <div class="card-progress">0 / —</div>
+                <div class="card-progress">0 / 19</div>
+                <div class="mini-bar"><div class="mini-fill" style="width:0%"></div></div>
+              </div>
+            </div>
+            <div class="category-card placeholder">
+              <div class="card-icon">✦</div>
+              <div class="card-info">
+                <h3>Dreams & Trials</h3>
+                <div class="card-progress">0 / 21</div>
                 <div class="mini-bar"><div class="mini-fill" style="width:0%"></div></div>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- Other views (placeholders for now) -->
+        <!-- Other views -->
         <section class="view" id="view-bosses">
           <h2 class="view-title">Bosses</h2>
           <p class="view-desc">Defeat the required bosses for completion percentage.</p>
           <div class="item-list" id="bosses-list">
-            <p class="coming-soon">Boss checklist coming next…</p>
+            <p class="coming-soon">Loading bosses…</p>
           </div>
         </section>
 
@@ -135,7 +151,7 @@
           <h2 class="view-title">Collectibles</h2>
           <p class="view-desc">Mask Shards, Vessel Fragments, Grubs, and more.</p>
           <div class="item-list" id="collectibles-list">
-            <p class="coming-soon">Collectibles checklist coming next…</p>
+            <p class="coming-soon">Loading collectibles…</p>
           </div>
         </section>
 
@@ -143,13 +159,13 @@
           <h2 class="view-title">Abilities & Spells</h2>
           <p class="view-desc">Movement abilities, spells, nail arts, and upgrades.</p>
           <div class="item-list" id="abilities-list">
-            <p class="coming-soon">Abilities checklist coming next…</p>
+            <p class="coming-soon">Loading abilities…</p>
           </div>
         </section>
 
         <section class="view" id="view-dreams-trials">
           <h2 class="view-title">Dreams & Trials</h2>
-          <p class="view-desc">Dreamers, Warrior Dreams, DLC bosses, Colosseum trials, and Godhome Pantheons.</p>
+          <p class="view-desc">Dreamers, Warrior Dreams, Dream Bosses, Colosseum trials, and Godhome Pantheons.</p>
           <div class="item-list" id="dreams-trials-list">
             <p class="coming-soon">Loading Dreams & Trials…</p>
           </div>
@@ -201,7 +217,7 @@
             <div><br>
               <h3>About</h3>
               <p>Hallownest Tracker is a fan-made tool for tracking Hollow Knight completion. It is not affiliated with Team Cherry.</p>
-              <p>Version: 1.2</p>
+              <p>Version: 1.3</p>
             </div>
           </div>
         </section>
