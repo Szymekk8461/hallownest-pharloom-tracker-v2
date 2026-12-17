@@ -49,28 +49,28 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 ## Project Structure
 
 - hallownest-tracker/
-- │   ├───index.html
-- │   └───README.md
+- │      ├───index.html
+- │      └───README.md
 - │
 - ├───assets
-- │   ├───abilities
-- │   ├───bosses
-- │   ├───charms
-- │   ├───collectibles
-- │   └───dreams-trials
+- │      ├───abilities
+- │      ├───bosses
+- │      ├───charms
+- │      ├───collectibles
+- │      └───dreams-trials
 - │
 - ├───css
-- │   └───style.css
+- │      └───style.css
 - │
 - ├───data
-- │   ├───abilities.json
-- │   ├───bosses.json
-- │   ├───charms.json
-- │   ├───collectibles.json
-- │   └───dreams-trials.json
+- │      ├───abilities.json
+- │      ├───bosses.json
+- │      ├───charms.json
+- │      ├───collectibles.json
+- │      └───dreams-trials.json
 - │
 - └───js
-      └───app.js
+-         └───app.js
 
 ## Changelog
 
