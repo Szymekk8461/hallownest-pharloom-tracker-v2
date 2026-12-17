@@ -49,28 +49,24 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 ## Project Structure
 
 - hallownest-tracker/
-- │      ├───index.html
-- │      └───README.md
-- │
-- ├───assets
-- │      ├───abilities
-- │      ├───bosses
-- │      ├───charms
-- │      ├───collectibles
-- │      └───dreams-trials
-- │
-- ├───css
-- │      └───style.css
-- │
-- ├───data
-- │      ├───abilities.json
-- │      ├───bosses.json
-- │      ├───charms.json
-- │      ├───collectibles.json
-- │      └───dreams-trials.json
-- │
-- └───js
--         └───app.js
+- ├── index.html               # App layout, sidebar navigation, and category views
+- ├── css/
+- │   └── style.css            # Dark theme styling, checklist cards, filters, and map layout
+- ├── js/
+- │   └── app.js               # State management, localStorage profiles, filtering, and 112% math
+- ├── data/
+- │   ├── bosses.json          # Boss encounters
+- │   ├── charms.json          # All 40 charms
+- │   ├── collectibles.json    # Mask Shards, Vessel Fragments, all 46 Grubs, Pale Ore, Charm Notches
+- │   ├── abilities.json       # Movement, Spells, Spell Upgrades, Nail Arts/Upgrades, Dream Nail, Keys
+- │   └── dreams-trials.json   # Dreamers, Warrior Dreams, DLC bosses, Colosseum Trials, Pantheons
+- ├── assets
+- │   ├── abilities            # Contains icons for abilities
+- │   ├── bosses               # Contains icons for bosses
+- │   ├── charms               # Contains icons for charms
+- │   ├── collectibles         # Contains icons for collectibles
+- │   └── dreams-trials        # Contains icons for dreams & trials
+- └── README.md
 
 ## Changelog
 
