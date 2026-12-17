@@ -1,4 +1,4 @@
-// Hallownest Tracker – Core App Logic (v0.9 – Polished UI + List/Grid/Compact Display Modes)
+// Hallownest Tracker – Core App Logic (v1.2 – Segregated Categories, Exact Item % Marks & PNG Icons)
 // Progress & layout preferences are stored in localStorage
 
 const STORAGE_KEY = 'hallownest-tracker';
@@ -47,7 +47,7 @@ function setActiveView(viewId) {
     const isTarget = v.id === `view-${viewId}`;
     v.classList.remove('active');
     if (isTarget) {
-      void v.offsetWidth; // trigger smooth entrance animation
+      void v.offsetWidth;
       v.classList.add('active');
     }
   });
@@ -137,7 +137,6 @@ async function loadJson(path) {
   }
 }
 
-// ----- Generic checklist categories -----
 const categories = {
   bosses:          { label: 'Bosses',          icon: '⚔', noun: 'bosses',       listEl: bossesListEl,       data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
   charms:          { label: 'Charms',          icon: '◇', noun: 'charms',       listEl: charmsListEl,       data: [], area: 'all', type: 'all', status: 'all', sortByArea: false },
@@ -150,6 +149,14 @@ function countsFor112(item) {
   return item.countsFor112 !== false;
 }
 
+function getItemPercentValue(item) {
+  if (item.id === 'kings_brand') return 2;
+  if (item.type === 'Mask Shard') return 0.25;
+  if (item.type === 'Vessel Fragment') return 1 / 3;
+  if (typeof item.percent === 'number') return item.percent;
+  return countsFor112(item) ? 1 : 0;
+}
+
 function getProgress(key) {
   const counting = categories[key].data.filter(countsFor112);
   const done = counting.filter(i => isChecked(i.id)).length;
@@ -160,23 +167,15 @@ function getCollectibles112Percent() {
   const items = categories.collectibles.data;
   const shards = items.filter(i => i.type === 'Mask Shard' && isChecked(i.id)).length;
   const vessels = items.filter(i => i.type === 'Vessel Fragment' && isChecked(i.id)).length;
-  return Math.floor(shards / 4) + Math.floor(vessels / 3);
+  const kingsBrand = isChecked('kings_brand') ? 2 : 0;
+  return Math.floor(shards / 4) + Math.floor(vessels / 3) + kingsBrand;
 }
 
-const TWO_PERCENT_IDS = new Set([
-  'mothwing_cloak',
-  'mantis_claw',
-  'crystal_heart',
-  'monarch_wings',
-  'ismas_tear',
-  'shade_cloak',
-  'kings_brand'
-]);
-
-function getAbilities112Percent() {
-  return categories.abilities.data
+function getCategoryPercent(key) {
+  if (key === 'collectibles') return getCollectibles112Percent();
+  return categories[key].data
     .filter(item => countsFor112(item) && isChecked(item.id))
-    .reduce((sum, item) => sum + (TWO_PERCENT_IDS.has(item.id) ? 2 : 1), 0);
+    .reduce((sum, item) => sum + getItemPercentValue(item), 0);
 }
 
 function renderChecklist(key) {
@@ -184,6 +183,7 @@ function renderChecklist(key) {
   if (!cat.listEl) return;
 
   const { done, total } = getProgress(key);
+  const earnedPct = getCategoryPercent(key);
   const areas = [...new Set(cat.data.map(i => i.area))].sort();
   const types = [...new Set(cat.data.map(i => i.type).filter(Boolean))];
   const hasBadge = cat.data.some(i => i.countsFor112 === false);
@@ -205,20 +205,12 @@ function renderChecklist(key) {
       ? 'Unlocked'
       : 'Collected';
 
-  const statNote = (key === 'bosses' || key === 'dreams-trials')
-    ? ' for 112%'
-    : key === 'collectibles'
-      ? ` for 112% (+${getCollectibles112Percent()}% earned)`
-      : key === 'abilities'
-        ? ` for 112% (+${getAbilities112Percent()}% earned)`
-        : '';
-
   const modeClass = `view-${state.displayMode}`;
 
   let html = `
     <div class="list-header">
       <div class="list-stats">
-        ${done} / ${total}${statNote} · showing ${list.length} of ${cat.data.length} ${cat.noun}
+        ${done} / ${total} for 112% (+${earnedPct}% earned) · showing ${list.length} of ${cat.data.length} ${cat.noun}
       </div>
       <div class="layout-switcher" role="group" aria-label="Display layout">
         <button class="layout-btn ${state.displayMode === 'list' ? 'active' : ''}" data-layout="list" title="Detailed list view">☰ List</button>
@@ -261,8 +253,18 @@ function renderChecklist(key) {
       lastArea = item.area;
     }
     const checked = isChecked(item.id);
-    const badge = hasBadge && countsFor112(item) ? '<span class="badge-112">112%</span>' : '';
+    const itemPct = getItemPercentValue(item);
+    const pctText = itemPct === 0
+      ? '0%'
+      : Number.isInteger(itemPct)
+        ? `+${itemPct}%`
+        : `+${itemPct.toFixed(2)}%`;
+    const badge = `<span class="badge-112">${pctText}</span>`;
     const typeTag = item.type ? `<span class="item-type-tag">${item.type}</span>` : '';
+    const fallbackIcon = item.icon || cat.icon;
+    const iconHtml = item.image
+      ? `<img src="${item.image}" alt="${item.name}" loading="lazy" onerror="this.outerHTML='${fallbackIcon}'">`
+      : fallbackIcon;
     const wiki = item.wiki
       ? `<a class="wiki-btn" href="${item.wiki}" target="_blank" rel="noopener noreferrer" title="Open ${item.name} on the Hollow Knight wiki">Wiki ↗</a>`
       : '';
@@ -270,7 +272,7 @@ function renderChecklist(key) {
     html += `
       <div class="item-card ${checked ? 'checked' : ''}" data-id="${item.id}" style="animation-delay: ${delay}ms">
         <div class="item-check">${checked ? '✓' : ''}</div>
-        <div class="item-icon">${item.icon || cat.icon}</div>
+        <div class="item-icon">${iconHtml}</div>
         <div class="item-info">
           <div class="item-name">${item.name} ${badge}</div>
           <div class="item-location">${item.location}</div>
@@ -363,12 +365,13 @@ function updateOverviewCards() {
 }
 
 function updateOverallProgress() {
-  const percent =
-    getProgress('bosses').done +
-    getProgress('charms').done +
-    getCollectibles112Percent() +
-    getAbilities112Percent() +
-    getProgress('dreams-trials').done;
+  const percent = Math.round(
+    getCategoryPercent('bosses') +
+    getCategoryPercent('charms') +
+    getCategoryPercent('collectibles') +
+    getCategoryPercent('abilities') +
+    getCategoryPercent('dreams-trials')
+  );
 
   if (overallPercentEl) overallPercentEl.textContent = `${percent}%`;
   if (overallFillEl) overallFillEl.style.width = `${Math.min((percent / 112) * 100, 100)}%`;
@@ -452,7 +455,7 @@ async function init() {
   updateOverviewCards();
   updateOverallProgress();
   renderAllViews();
-  console.log('Hallownest Tracker v0.9 – ready.');
+  console.log('Hallownest Tracker v1.2 – ready.');
 }
 
 init();
