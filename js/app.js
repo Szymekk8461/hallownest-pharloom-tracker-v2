@@ -613,13 +613,22 @@ function renderHuntersJournal() { renderChecklist('hunters-journal'); }
 
 function categoryCard(key) {
   const cat = categories[key];
-  const { done, total } = getProgress(key);
+  if (!cat) return '';
+  const isNonMain = NON_112_CATEGORIES.has(key);
+  const done = isNonMain
+    ? cat.data.filter(i => isChecked(i.id)).length
+    : getProgress(key).done;
+  const total = isNonMain
+    ? cat.data.length
+    : getProgress(key).total;
   const pct = total ? (done / total) * 100 : 0;
+  const subtitle = isNonMain ? ' (0%)' : '';
+
   return `
     <div class="category-card" data-goto="${key}">
       <div class="card-icon">${renderCategoryIcon(key) || cat.icon}</div>
       <div class="card-info">
-        <h3>${cat.label}</h3>
+        <h3>${cat.label}${subtitle}</h3>
         <div class="card-progress">${done} / ${total || '—'}</div>
         <div class="mini-bar"><div class="mini-fill" style="width:${pct}%"></div></div>
       </div>
@@ -635,6 +644,8 @@ function updateOverviewCards() {
     ${categoryCard('collectibles')}
     ${categoryCard('abilities')}
     ${categoryCard('dreams-trials')}
+    ${categoryCard('side-collectibles')}
+    ${categoryCard('hunters-journal')}
   `;
   grid.querySelectorAll('.category-card[data-goto]').forEach(card => {
     card.addEventListener('click', () => setActiveView(card.dataset.goto));
