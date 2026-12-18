@@ -1,4 +1,4 @@
-# Hallownest Tracker
+# Hallownest + Pharloom Tracker
 
 A simple, dark-themed progress tracker for **Hollow Knight 112% completion** (base game + all free DLCs).
 
@@ -46,36 +46,22 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 6. **Map (`#view-map`)**
    - Embedded interactive Hallownest map with toggleable source switcher (ScriptersWar / Hollow Knight Wiki) and fullscreen launcher.
 
-## Project Structure
-
-- hallownest-tracker/
-- ├── index.html               # App layout, sidebar navigation, and category views
-- ├── css/
-- │   └── style.css            # Dark theme styling, checklist cards, filters, and map layout
-- ├── js/
-- │   └── app.js               # State management, localStorage profiles, filtering, and 112% math
-- ├── data/
-- │   ├── bosses.json          # Boss encounters
-- │   ├── charms.json          # All 40 charms
-- │   ├── collectibles.json    # Mask Shards, Vessel Fragments, all 46 Grubs, Pale Ore, Charm Notches
-- │   ├── abilities.json       # Movement, Spells, Spell Upgrades, Nail Arts/Upgrades, Dream Nail, Keys
-- │   ├── side-collectibles.json    # Rancid eggs, Wanderer's Journals, Hallownest Seals, King's Idols, Arcane Eggs
-- │   ├── hunters-journal.json # Hunter's Journal Entries
-- │   └── dreams-trials.json   # Dreamers, Warrior Dreams, DLC bosses, Colosseum Trials, Pantheons
-- ├── assets
-- │   ├── abilities            # Contains icons for abilities
-- │   ├── bosses               # Contains icons for bosses
-- │   ├── charms               # Contains icons for charms
-- │   ├── collectibles         # Contains icons for collectibles
-- │   ├── side-collectibles    # Contains icons for side collectibles
-- │   ├── hunters-journal      # Contains icons for hunter's journal
-- │   ├── category-icons       # Contains icons for category icons
-- │   ├── dreams-trials        # Contains icons for dreams & trials
-- │   ├── favicon.ico
-- │   └── logo.png
-- └── README.md
-
 ## Changelog
+
+- coming soon
+   - Every flea category
+   - Fix animations in overview
+   - Reelbugs category
+   - finish the collectibles and side-collectibles
+
+- v2.0 Added Pharloom tracker
+   - Added a button to change between pharloom and hallownest.
+   - Added categories for bosses, crests & tools, Collectibles, abilities & skills, wishes & trials, side collectibles and hunter's journal.
+   - Pharloom map wip.
+   - Added icons for the categories for Pharloom tracker.
+   - Added every entry for every category, still wip.
+   - Added how many quest points a wish gives after completing.
+   - Added displaying every category in the overview in both hallownest and pharloom tracker.
 
 - v1.6 Phone layout fixes
    - Fixed squares layout on phones so they would look like actual squares.
@@ -103,7 +89,7 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 
 - v1.1 Styles
    - Changed the styles of the menu animations and transitions.
-   - Added buttons to change from list to squares and compact
+   - Added buttons to change list layouts from list to squares and compact
 
 - v1.0 Interactive Map & Full Documentation
    - Added the embedded Interactive Map of Hallownest in the Map view with source switcher (ScriptersWar & Hollow Knight Wiki) and fullscreen link.
