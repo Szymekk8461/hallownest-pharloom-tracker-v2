@@ -1,0 +1,178 @@
+[
+  {
+    "id": "ss_psalm_cylinder_1",
+    "name": "Psalm Cylinder #1 (Cardinius)",
+    "type": "Psalm Cylinder",
+    "location": "In Whispering Vaults, inside the room with Vaultkeeper Cardinius.",
+    "area": "Whispering Vaults",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
+  },
+  {
+    "id": "ss_psalm_cylinder_2",
+    "name": "Psalm Cylinder #2 (Underworks)",
+    "type": "Psalm Cylinder",
+    "location": "In Underworks, below the room where The Unravelled is fought.",
+    "area": "Underworks",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
+  },
+  {
+    "id": "ss_psalm_cylinder_3",
+    "name": "Psalm Cylinder #3 (High Halls)",
+    "type": "Psalm Cylinder",
+    "location": "In High Halls, northwest of the Ventrica inside a maze of pipes.",
+    "area": "High Halls",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
+  },
+  {
+    "id": "ss_psalm_cylinder_4",
+    "name": "Psalm Cylinder #4 (Grindle)",
+    "type": "Psalm Cylinder",
+    "location": "Bought from Grindle for 240 Rosaries.",
+    "area": "Blasted Steps",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
+  },
+  {
+    "id": "ss_psalm_cylinder_5",
+    "name": "Psalm Cylinder #5 (East Vaults)",
+    "type": "Psalm Cylinder",
+    "location": "Far east Whispering Vaults, after ascending a large wind shaft and looping west.",
+    "area": "Whispering Vaults",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
+  },
+  {
+    "id": "ss_psalm_cylinder_6",
+    "name": "Psalm Cylinder #6 (Sea of Sorrow)",
+    "type": "Psalm Cylinder · Sea of Sorrow",
+    "location": "Lower Drowned Depths, fished from a pond near a bench (requires Linecaster).",
+    "area": "Drowned Depths",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
+  },
+  {
+    "id": "ss_sacred_cylinder",
+    "name": "Sacred Cylinder",
+    "type": "Psalm Cylinder",
+    "location": "Lower Whispering Vaults, accessible via Underworks after defeating Trobbio (teaches Vaultkeeper's Melody).",
+    "area": "Whispering Vaults",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
+  },
+  {
+    "id": "ss_bone_scroll",
+    "name": "Bone Scroll",
+    "type": "Relic",
+    "location": "Historical relic left by a fallen pilgrim.",
+    "area": "Pharloom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+  },
+  {
+    "id": "ss_weaver_effigy",
+    "name": "Weaver Effigy",
+    "type": "Relic",
+    "location": "Carved bone idol of an ancient Weaver.",
+    "area": "Pharloom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+  },
+  {
+    "id": "ss_choral_commandment",
+    "name": "Choral Commandment",
+    "type": "Relic",
+    "location": "Worn order issued by the Citadel.",
+    "area": "The Citadel",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+  },
+  {
+    "id": "ss_rune_harp",
+    "name": "Rune Harp",
+    "type": "Relic",
+    "location": "Old Weaver recording instrument inscribed with runes.",
+    "area": "Pharloom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+  },
+  {
+    "id": "ss_arcane_egg",
+    "name": "Arcane Egg",
+    "type": "Relic",
+    "location": "Ancient black stone egg from before Pharloom.",
+    "area": "Pharloom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+  },
+  {
+    "id": "ss_growstone",
+    "name": "Growstone",
+    "type": "Steel Soul",
+    "location": "Regrowing shell-shard stone exclusive to Steel Soul mode.",
+    "area": "Pharloom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Consumables"
+  },
+  {
+    "id": "ss_silkeater",
+    "name": "Silkeater",
+    "type": "Consumable",
+    "location": "Consumed to retrieve a cocoon after falling in battle.",
+    "area": "Pharloom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Consumables"
+  },
+  {
+    "id": "ss_sprintmaster_memento",
+    "name": "Sprintmaster Memento",
+    "type": "Memento",
+    "location": "Awarded by Sprintmaster Swift for display in the Materium.",
+    "area": "Bellhart",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  },
+  {
+    "id": "ss_guardians_memento",
+    "name": "Guardian's Memento",
+    "type": "Memento",
+    "location": "Display memento for the Materium.",
+    "area": "Bellhart",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  }
+]

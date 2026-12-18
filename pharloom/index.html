@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharloom Tracker — Hollow Knight: Silksong</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-left">
+        <div class="header-brand-row">
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+          <img class="game-logo" src="assets/icon.png" alt="Pharloom Logo">
+          <div>
+            <h1 class="logo">Pharloom Tracker</h1>
+            <span class="subtitle">107% Completion</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-center">
+        <div class="overall-progress">
+          <div class="percent" id="overall-percent">0%</div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="overall-fill" style="width: 0%"></div>
+          </div>
+          <div class="progress-label">Overall Progress</div>
+        </div>
+      </div>
+      <div class="header-right">
+        <a class="game-switch-btn game-switch-btn--hallownest" href="../" title="Switch to Hallownest Tracker">
+          Switch to Hallownest
+        </a>
+        <div class="profile-switcher">
+          <label for="profile-select">Profile</label>
+          <select id="profile-select">
+            <option value="default">You</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+      <aside class="sidebar" id="sidebar">
+        <nav class="nav">
+          <button class="nav-item active" data-view="overview">
+            <span class="nav-icon">◆</span> Overview
+          </button>
+          <button class="nav-item" data-view="bosses">
+            <span class="nav-icon"><img src="assets/category-icons/Lace.png" alt=""></span> Bosses
+          </button>
+          <button class="nav-item" data-view="charms">
+            <span class="nav-icon"><img src="assets/category-icons/Cogfly.png" alt=""></span> Crests & Tools
+          </button>
+          <button class="nav-item" data-view="collectibles">
+            <span class="nav-icon"><img src="assets/category-icons/Mask_Shard.png" alt=""></span> Collectibles
+          </button>
+          <button class="nav-item" data-view="abilities">
+            <span class="nav-icon"><img src="assets/category-icons/Deep_Memory_Prompt.png" alt=""></span> Abilities & Skills
+          </button>
+          <button class="nav-item" data-view="dreams-trials">
+            <span class="nav-icon"><img src="assets/category-icons/Wayfarer_Quest_Icon.png" alt=""></span> Wishes & Trials
+          </button>
+          <button class="nav-item" data-view="side-collectibles">
+            <span class="nav-icon"><img src="assets/category-icons/Rosary_String.png" alt=""></span> Side Collectibles
+          </button>
+          <button class="nav-item" data-view="hunters-journal">
+            <span class="nav-icon"><img src="assets/category-icons/Hunter's_Memento.png" alt=""></span> Hunter's Journal
+          </button>
+          <button class="nav-item" data-view="map">
+            <span class="nav-icon">◎</span> Map
+          </button>
+          <button class="nav-item" data-view="settings">
+            <span class="nav-icon">⚙</span> Settings
+          </button>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="save-status" id="save-status">Progress saved locally</p>
+        </div>
+      </aside>
+
+      <main class="content" id="content">
+        <section class="view active" id="view-overview">
+          <h2 class="view-title">Overview</h2>
+          <p class="view-desc">Track your progress across Pharloom.</p>
+          <div class="category-grid" id="category-grid"></div>
+        </section>
+        <section class="view" id="view-bosses">
+          <h2 class="view-title">Bosses</h2>
+          <div class="item-list" id="bosses-list"></div>
+        </section>
+        <section class="view" id="view-charms">
+          <h2 class="view-title">Crests & Tools</h2>
+          <div class="item-list" id="charms-list"></div>
+        </section>
+        <section class="view" id="view-collectibles">
+          <h2 class="view-title">Collectibles</h2>
+          <div class="item-list" id="collectibles-list"></div>
+        </section>
+        <section class="view" id="view-abilities">
+          <h2 class="view-title">Abilities & Skills</h2>
+          <div class="item-list" id="abilities-list"></div>
+        </section>
+        <section class="view" id="view-dreams-trials">
+          <h2 class="view-title">Wishes & Trials</h2>
+          <div class="item-list" id="dreams-trials-list"></div>
+        </section>
+        <section class="view" id="view-side-collectibles">
+          <h2 class="view-title">Side Collectibles</h2>
+          <div class="item-list" id="side-collectibles-list"></div>
+        </section>
+        <section class="view" id="view-hunters-journal">
+          <h2 class="view-title">Hunter's Journal</h2>
+          <div class="item-list" id="hunters-journal-list"></div>
+        </section>
+        <section class="view" id="view-map">
+          <div class="map-header">
+            <div>
+              <h2 class="view-title">Map of Pharloom</h2>
+              <p class="view-desc">Browse Pharloom regions and markers.</p>
+            </div>
+            <a class="wiki-btn" href="https://hollowknight.wiki/w/Pharloom" target="_blank" rel="noopener noreferrer">
+              Open Wiki ↗
+            </a>
+          </div>
+          <div class="map-container">
+            <iframe
+              id="pharloom-map-frame"
+              src="https://hollowknight.wiki/w/Pharloom"
+              title="Map of Pharloom"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+        <section class="view" id="view-settings">
+          <h2 class="view-title">Settings</h2>
+          <div class="settings-panel">
+            <div class="setting-group">
+              <h3>Profiles</h3>
+              <button class="btn" id="add-profile-btn">Add Profile</button>
+            </div>
+            <div class="setting-group">
+              <h3>Data</h3>
+              <button class="btn secondary" id="export-btn">Export Progress</button>
+              <button class="btn secondary" id="import-btn">Import Progress</button>
+              <button class="btn danger" id="reset-btn">Reset Current Profile</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
