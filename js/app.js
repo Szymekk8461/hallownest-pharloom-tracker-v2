@@ -751,3 +751,29 @@ async function init() {
 }
 
 init();
+function updateOverviewCards() {
+  const grid = document.getElementById('category-grid');
+  if (!grid) return;
+
+  const order = [
+    'bosses',
+    'charms',
+    'collectibles',
+    'abilities',
+    'dreams-trials',
+    'side-collectibles',
+    'hunters-journal'
+  ];
+
+  grid.innerHTML = order
+    .map((key, idx) => categoryCard(key))
+    .join('');
+
+  grid.querySelectorAll('.category-card[data-goto]').forEach((card, idx) => {
+    card.style.animationDelay = `${Math.min(idx * 45, 300)}ms`;
+    card.classList.remove('card-enter');
+    void card.offsetWidth;
+    card.classList.add('card-enter');
+    card.addEventListener('click', () => setActiveView(card.dataset.goto));
+  });
+}

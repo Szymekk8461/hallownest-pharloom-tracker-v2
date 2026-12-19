@@ -48,20 +48,23 @@ Built for you and your friends. Progress is saved in the browser (localStorage) 
 
 ## Changelog
 
-- coming soon
-   - Every flea category
+- v2.3 Icons
+   - Added every icon for all categories
+   - Added icons for the categories for Pharloom tracker.
+
+- v2.2 Fixes
+   - Finished the collectibles and side-collectibles
+   - Added displaying every category in the overview in both hallownest and pharloom tracker.
    - Fix animations in overview
-   - Reelbugs category
-   - finish the collectibles and side-collectibles
+
+- v2.1 Fleas and wishes
+   - Added every flea to collectibles category
+   - Added how many quest points a wish gives after completing.
 
 - v2.0 Added Pharloom tracker
    - Added a button to change between pharloom and hallownest.
    - Added categories for bosses, crests & tools, Collectibles, abilities & skills, wishes & trials, side collectibles and hunter's journal.
-   - Pharloom map wip.
-   - Added icons for the categories for Pharloom tracker.
-   - Added every entry for every category, still wip.
-   - Added how many quest points a wish gives after completing.
-   - Added displaying every category in the overview in both hallownest and pharloom tracker.
+   - Added every entry for every category
 
 - v1.6 Phone layout fixes
    - Fixed squares layout on phones so they would look like actual squares.
