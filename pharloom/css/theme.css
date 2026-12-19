@@ -53,3 +53,18 @@ body {
   border-color: rgba(136, 228, 214, 0.75);
   color: #ffffff;
 }
+
+@keyframes overviewCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#view-overview.active .category-card.card-enter {
+  animation: overviewCardIn 260ms ease both;
+}

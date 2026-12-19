@@ -8,6 +8,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Silkspear.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Silk_Skills"
   },
   {
@@ -19,6 +20,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Thread_Storm.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Silk_Skills"
   },
   {
@@ -30,6 +32,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Cross_Stitch.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Silk_Skills"
   },
   {
@@ -41,6 +44,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Sharpdart.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Silk_Skills"
   },
   {
@@ -52,6 +56,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Rune_Rage.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Silk_Skills"
   },
   {
@@ -63,6 +68,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Pale_Nails.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Silk_Skills"
   },
   {
@@ -74,6 +80,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Swift_Step_Splash.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Ancestral_Arts"
   },
   {
@@ -85,6 +92,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Cling_Grip_Splash.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Ancestral_Arts"
   },
   {
@@ -96,6 +104,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Needolin_Splash.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Ancestral_Arts"
   },
   {
@@ -107,6 +116,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Clawline_Splash.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Ancestral_Arts"
   },
   {
@@ -118,6 +128,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Silk_Soar_Splash.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Ancestral_Arts"
   },
   {
@@ -129,6 +140,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Sylphsong_Splash.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Ancestral_Arts"
   },
   {
@@ -140,6 +152,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Conductor's_Melody_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Needolin_Melodies"
   },
   {
@@ -151,6 +164,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Architect's_Melody_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Needolin_Melodies"
   },
   {
@@ -162,6 +176,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "↑",
+    "image": "assets/abilities/Vaultkeeper's_Melody_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Needolin_Melodies"
   },
   {
@@ -173,6 +188,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Beastling_Call_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Needolin_Melodies"
   },
   {
@@ -184,6 +200,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Elegy_of_the_Deep_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Needolin_Melodies"
   },
   {
@@ -195,6 +212,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Spell_Core.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Other_Abilities"
   },
   {
@@ -206,6 +224,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Needle_Strike_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Other_Abilities"
   },
   {
@@ -217,6 +236,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Drifter's_Cloak_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Other_Abilities"
   },
   {
@@ -228,6 +248,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Faydown_Cloak_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Other_Abilities"
   },
   {
@@ -239,6 +260,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Silk_Heart_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Other_Abilities"
   },
   {
@@ -250,6 +272,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Farsight_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Other_Abilities"
   },
   {
@@ -261,6 +284,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "↑",
+    "image": "assets/abilities/Everbloom_Art.png",
     "wiki": "https://hollowknight.wiki/w/Skills_and_Abilities_(Silksong)#Other_Abilities"
   }
 ]

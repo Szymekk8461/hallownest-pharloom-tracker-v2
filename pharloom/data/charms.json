@@ -8,6 +8,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "◇",
+    "image": "assets/charms/Hunter_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -19,6 +20,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Hunter_Crest_Inventory_Evolved.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -30,6 +32,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Reaper_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -41,6 +44,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Wanderer_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -52,6 +56,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Beast_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -63,6 +68,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "◇",
+    "image": "assets/charms/Cursed_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -74,6 +80,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Witch_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -85,6 +92,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Architect_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -96,6 +104,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Seafarer_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -107,6 +116,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Seafarer_Crest_Inventory_Evolved.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -118,6 +128,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "◇",
+    "image": "assets/charms/Shaman_Crest_Inventory.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -129,6 +140,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "◇",
+    "image": "assets/charms/Hornet_No_Cloak.png",
     "wiki": "https://hollowknight.wiki/w/Crests"
   },
   {
@@ -140,6 +152,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "◇",
+    "image": "assets/charms/Vesticrest_Single.png",
     "wiki": "https://hollowknight.wiki/w/Crests#Vesticrest"
   },
   {
@@ -151,6 +164,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "◇",
+    "image": "assets/charms/Vesticrest.png",
     "wiki": "https://hollowknight.wiki/w/Crests#Vesticrest"
   },
   {
@@ -162,6 +176,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Straight_Pin.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -173,6 +188,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Threefold_Pin.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -184,6 +200,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Sting_Shard.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -195,6 +212,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Tacks.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -206,6 +224,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Longpin.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -217,6 +236,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Curveclaw.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -228,6 +248,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🔴",
+    "image": "assets/charms/Curvesickle.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -239,6 +260,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Throwing_Ring.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -250,6 +272,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Pimpillo.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -261,6 +284,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Saltpillo.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -272,6 +296,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Conchcutter.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -283,6 +308,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Silkshot.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -294,6 +320,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🔴",
+    "image": "assets/charms/Twelfth_Architect_Silkshot.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -305,6 +332,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🔴",
+    "image": "assets/charms/Forge_Daughter_Silkshot.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -316,6 +344,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Delver's_Drill.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -327,6 +356,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Cogwork_Wheel.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -338,6 +368,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Cogfly.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -349,6 +380,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Rosary_Cannon.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -360,6 +392,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Voltvessels.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -371,6 +404,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Flintslate.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -382,6 +416,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🔴",
+    "image": "assets/charms/Snare_Setter.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -393,6 +428,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Flea_Brew.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -404,6 +440,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Plasmium_Phial.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -415,6 +452,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🔴",
+    "image": "assets/charms/Needle_Phial.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -426,6 +464,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔴",
+    "image": "assets/charms/Linecaster.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Red_Tools"
   },
   {
@@ -437,6 +476,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Druid's_Eye.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -448,6 +488,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🔵",
+    "image": "assets/charms/Druid's_Eyes.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -459,6 +500,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Magma_Bell.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -470,6 +512,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Warding_Bell.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -481,6 +524,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Pollip_Pouch.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -492,6 +536,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Fractured_Mask.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -503,6 +548,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Multibinder.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -514,6 +560,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Weavelight.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -525,6 +572,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Sawtooth_Circlet.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -536,6 +584,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Injector_Band.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -547,6 +596,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Spool_Extender.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -558,6 +608,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Reserve_Bind.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -569,6 +620,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Claw_Mirror.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -580,6 +632,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🔵",
+    "image": "assets/charms/Claw_Mirrors.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -591,6 +644,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Memory_Crystal.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -602,6 +656,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Snitch_Pick.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -613,6 +668,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Volt_Filament.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -624,6 +680,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Quick_Sling.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -635,6 +692,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Wreath_of_Purity.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -646,6 +704,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Longclaw.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -657,6 +716,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Salt_Satchel.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -668,6 +728,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Wispfire_Lantern.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -679,7 +740,20 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Egg_of_Flealia.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
+  },
+  {
+    "id": "ss_tool_pin_badge",
+    "name": "Pin Badge",
+    "type": "Blue Tool",
+    "location": "Given by Pinstress in Mount Fay after completing the Fatal Resolve Wish (reduces Needle Strike charge time by 40%).",
+    "area": "Mount Fay",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "🔵",
+    "image": "assets/charms/Pin_Badge.png",
+    "wiki": "https://hollowknight.wiki/w/Pin_Badge"
   },
   {
     "id": "ss_tool_deep_pearl",
@@ -690,6 +764,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🔵",
+    "image": "assets/charms/Deep_Pearl.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Blue_Tools"
   },
   {
@@ -701,6 +776,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Compass.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -712,6 +788,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Magnetite_Brooch.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -723,6 +800,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Shard_Pendant.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -734,6 +812,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Silkspeed_Anklets.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -745,6 +824,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Weighted_Belt.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -756,6 +836,19 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Dead_Bug's_Purse.png",
+    "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
+  },
+  {
+    "id": "ss_tool_shell_satchel",
+    "name": "Shell Satchel",
+    "type": "Yellow Tool",
+    "location": "Steel Soul replacement for Dead Bug's Purse.",
+    "area": "Wormways",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🟡",
+    "image": "assets/charms/Shell_Satchel.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -767,7 +860,44 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Magnetite_Dice.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
+  },
+  {
+    "id": "ss_tool_scuttlebrace",
+    "name": "Scuttlebrace",
+    "type": "Yellow Tool",
+    "location": "Purchased from the Twelfth Architect in Underworks (140 Rosaries + 1 Craftmetal); enables backward scuttling.",
+    "area": "Underworks",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "🟡",
+    "image": "assets/charms/Scuttlebrace.png",
+    "wiki": "https://hollowknight.wiki/w/Scuttlebrace"
+  },
+  {
+    "id": "ss_tool_ascendants_grip",
+    "name": "Ascendant's Grip",
+    "type": "Yellow Tool",
+    "location": "Sold by Jubilana in Songclave (350 Rosaries); lets Hornet stick in place on walls while using Cling Grip.",
+    "area": "Choral Chambers",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "🟡",
+    "image": "assets/charms/Ascendant's_Grip.png",
+    "wiki": "https://hollowknight.wiki/w/Ascendant%27s_Grip"
+  },
+  {
+    "id": "ss_tool_spider_strings",
+    "name": "Spider Strings",
+    "type": "Yellow Tool",
+    "location": "Purchased from Jubilana in Songclave (320 Rosaries) after completing The Lost Merchant Wish.",
+    "area": "Choral Chambers",
+    "countsFor112": true,
+    "percent": 1,
+    "icon": "🟡",
+    "image": "assets/charms/Spider_Strings.png",
+    "wiki": "https://hollowknight.wiki/w/Spider_Strings"
   },
   {
     "id": "ss_tool_thiefs_mark",
@@ -778,6 +908,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Thief's_Mark.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -789,6 +920,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Barbed_Bracelet.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   },
   {
@@ -800,6 +932,7 @@
     "countsFor112": true,
     "percent": 1,
     "icon": "🟡",
+    "image": "assets/charms/Trextant.png",
     "wiki": "https://hollowknight.wiki/w/Tools#Yellow_Tools"
   }
 ]

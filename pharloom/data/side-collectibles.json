@@ -8,6 +8,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Psalm_Cylinder.png",
     "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
   },
   {
@@ -19,6 +20,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Psalm_Cylinder.png",
     "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
   },
   {
@@ -30,6 +32,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Psalm_Cylinder.png",
     "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
   },
   {
@@ -41,6 +44,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Psalm_Cylinder.png",
     "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
   },
   {
@@ -52,6 +56,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Psalm_Cylinder.png",
     "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
   },
   {
@@ -63,6 +68,7 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Psalm_Cylinder_Bay.png",
     "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
   },
   {
@@ -74,62 +80,212 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Sacred_Cylinder.png",
     "wiki": "https://hollowknight.wiki/w/Psalm_Cylinder"
   },
   {
-    "id": "ss_bone_scroll",
-    "name": "Bone Scroll",
-    "type": "Relic",
-    "location": "Historical relic left by a fallen pilgrim.",
-    "area": "Pharloom",
+    "id": "ss_bone_scroll_1",
+    "name": "Bone Scroll #1 (Far Fields)",
+    "type": "Bone Scroll",
+    "location": "East of the Seamstress's home in Far Fields, up a tall wind current.",
+    "area": "Far Fields",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
-    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+    "image": "assets/side-collectibles/Bone_Scroll.png",
+    "wiki": "https://hollowknight.wiki/w/Bone_Scroll"
   },
   {
-    "id": "ss_weaver_effigy",
-    "name": "Weaver Effigy",
-    "type": "Relic",
-    "location": "Carved bone idol of an ancient Weaver.",
-    "area": "Pharloom",
+    "id": "ss_bone_scroll_2",
+    "name": "Bone Scroll #2 (Greymoor)",
+    "type": "Bone Scroll",
+    "location": "East of Halfway Home in Greymoor.",
+    "area": "Greymoor",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
-    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+    "image": "assets/side-collectibles/Bone_Scroll.png",
+    "wiki": "https://hollowknight.wiki/w/Bone_Scroll"
   },
   {
-    "id": "ss_choral_commandment",
-    "name": "Choral Commandment",
-    "type": "Relic",
-    "location": "Worn order issued by the Citadel.",
-    "area": "The Citadel",
+    "id": "ss_bone_scroll_3",
+    "name": "Bone Scroll #3 (Underworks)",
+    "type": "Bone Scroll",
+    "location": "Western Underworks (below the map room).",
+    "area": "Underworks",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
-    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+    "image": "assets/side-collectibles/Bone_Scroll.png",
+    "wiki": "https://hollowknight.wiki/w/Bone_Scroll"
   },
   {
-    "id": "ss_rune_harp",
-    "name": "Rune Harp",
-    "type": "Relic",
-    "location": "Old Weaver recording instrument inscribed with runes.",
-    "area": "Pharloom",
+    "id": "ss_bone_scroll_4",
+    "name": "Bone Scroll #4 (Wisp Thicket)",
+    "type": "Bone Scroll",
+    "location": "In the room east of the bench in Wisp Thicket.",
+    "area": "Wisp Thicket",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
-    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+    "image": "assets/side-collectibles/Bone_Scroll.png",
+    "wiki": "https://hollowknight.wiki/w/Bone_Scroll"
+  },
+  {
+    "id": "ss_bone_scroll_5_sea_of_sorrow",
+    "name": "Bone Scroll #5 (Sea of Sorrow)",
+    "type": "Bone Scroll · Sea of Sorrow",
+    "location": "Scourer's Fort, above the eastern shore.",
+    "area": "Scourer's Fort",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Bone_Scroll.png",
+    "wiki": "https://hollowknight.wiki/w/Bone_Scroll"
+  },
+  {
+    "id": "ss_weaver_effigy_1",
+    "name": "Weaver Effigy #1 (Camora)",
+    "type": "Weaver Effigy",
+    "location": "Bone Bottom, west of Mosshome and below the entrance to Wormways.",
+    "area": "Bone Bottom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Weaver_Effigy.png",
+    "wiki": "https://hollowknight.wiki/w/Weaver_Effigy"
+  },
+  {
+    "id": "ss_weaver_effigy_2",
+    "name": "Weaver Effigy #2 (Keelal)",
+    "type": "Weaver Effigy",
+    "location": "Shellwood, east of Chapel of the Witch (after Rite of Rebirth).",
+    "area": "Shellwood",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Weaver_Effigy.png",
+    "wiki": "https://hollowknight.wiki/w/Weaver_Effigy"
+  },
+  {
+    "id": "ss_weaver_effigy_3",
+    "name": "Weaver Effigy #3 (Atla)",
+    "type": "Weaver Effigy",
+    "location": "The Slab, below First Sinner's cell behind spiked coral nuts (Key of Apostate).",
+    "area": "The Slab",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Weaver_Effigy.png",
+    "wiki": "https://hollowknight.wiki/w/Weaver_Effigy"
+  },
+  {
+    "id": "ss_choral_commandment_1",
+    "name": "Choral Commandment #1 (Bone Bottom)",
+    "type": "Choral Commandment",
+    "location": "On a ledge on the east side of the shaft above Bone Bottom, accessed from western Mosshome behind a breakable wall.",
+    "area": "Bone Bottom",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Choral_Commandment.png",
+    "wiki": "https://hollowknight.wiki/w/Choral_Commandment"
+  },
+  {
+    "id": "ss_choral_commandment_2",
+    "name": "Choral Commandment #2 (West Whiteward)",
+    "type": "Choral Commandment",
+    "location": "Left side of the room in Whiteward; picking it up triggers an ambush by a Dreg Husk.",
+    "area": "Whiteward",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Choral_Commandment.png",
+    "wiki": "https://hollowknight.wiki/w/Choral_Commandment"
+  },
+  {
+    "id": "ss_choral_commandment_3",
+    "name": "Choral Commandment #3 (Jubilana)",
+    "type": "Choral Commandment",
+    "location": "Bought from Jubilana in Songclave for 180 Rosaries after completing The Lost Merchant.",
+    "area": "Choral Chambers",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Choral_Commandment.png",
+    "wiki": "https://hollowknight.wiki/w/Choral_Commandment"
+  },
+  {
+    "id": "ss_choral_commandment_4",
+    "name": "Choral Commandment #4 (East Whiteward)",
+    "type": "Choral Commandment",
+    "location": "Right side of the room among corpses behind a breakable wall (requires Silk Soar or a precise Faydown Cloak jump).",
+    "area": "Whiteward",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Choral_Commandment.png",
+    "wiki": "https://hollowknight.wiki/w/Choral_Commandment"
+  },
+  {
+    "id": "ss_choral_commandment_5_sea_of_sorrow",
+    "name": "Choral Commandment #5 (Sea of Sorrow)",
+    "type": "Choral Commandment · Sea of Sorrow",
+    "location": "Right side of the basement in Saltbreak Manor (behind a breakable wall), at the end of a corridor guarded by Saltspores.",
+    "area": "Saltbreak Manor",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Choral_Commandment.png",
+    "wiki": "https://hollowknight.wiki/w/Choral_Commandment"
+  },
+  {
+    "id": "ss_rune_harp_1",
+    "name": "Rune Harp #1 (Weavenest Atla)",
+    "type": "Rune Harp",
+    "location": "Upper-left ledge of a room right of the lift shaft (requires Needolin).",
+    "area": "Weavenest Atla",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Rune_Harp.png",
+    "wiki": "https://hollowknight.wiki/w/Rune_Harp"
+  },
+  {
+    "id": "ss_rune_harp_2",
+    "name": "Rune Harp #2 (Weavenest Cindril)",
+    "type": "Rune Harp",
+    "location": "Lower level of Weavenest Cindril (Needolin, Silkspeed Anklets, Flea Brew).",
+    "area": "Far Fields",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Rune_Harp.png",
+    "wiki": "https://hollowknight.wiki/w/Rune_Harp"
+  },
+  {
+    "id": "ss_rune_harp_3",
+    "name": "Rune Harp #3 (High Halls)",
+    "type": "Rune Harp",
+    "location": "Left side of Conductor Ballador's room in Act 3.",
+    "area": "High Halls",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Rune_Harp.png",
+    "wiki": "https://hollowknight.wiki/w/Rune_Harp"
   },
   {
     "id": "ss_arcane_egg",
     "name": "Arcane Egg",
-    "type": "Relic",
-    "location": "Ancient black stone egg from before Pharloom.",
-    "area": "Pharloom",
+    "type": "Arcane Egg",
+    "location": "The Abyss, at the dead end of a room accessible from the west.",
+    "area": "The Abyss",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
-    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Tradables"
+    "image": "assets/side-collectibles/Arcane_Egg_Silksong.png",
+    "wiki": "https://hollowknight.wiki/w/Arcane_Egg_(Silksong)"
   },
   {
     "id": "ss_growstone",
@@ -140,39 +296,115 @@
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Growstone_4.png",
     "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Consumables"
   },
   {
-    "id": "ss_silkeater",
-    "name": "Silkeater",
-    "type": "Consumable",
-    "location": "Consumed to retrieve a cocoon after falling in battle.",
+    "id": "ss_craw_summons",
+    "name": "Craw Summons",
+    "type": "Key",
+    "location": "Scrawled missive on a tattered black rag.",
     "area": "Pharloom",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
-    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Consumables"
+    "image": "assets/side-collectibles/Craw_Summons.png",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Keys"
   },
   {
     "id": "ss_sprintmaster_memento",
     "name": "Sprintmaster Memento",
     "type": "Memento",
-    "location": "Awarded by Sprintmaster Swift for display in the Materium.",
+    "location": "Gilded trophy awarded by Sprintmaster Swift for display in the Materium.",
     "area": "Bellhart",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Sprintmaster_Memento.png",
     "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
   },
   {
     "id": "ss_guardians_memento",
     "name": "Guardian's Memento",
     "type": "Memento",
-    "location": "Display memento for the Materium.",
+    "location": "Aged medallion displayed in the Bellhome Materium.",
     "area": "Bellhart",
     "countsFor112": false,
     "percent": 0,
     "icon": "🥚",
+    "image": "assets/side-collectibles/Guardian's_Memento.png",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  },
+  {
+    "id": "ss_heros_memento",
+    "name": "Hero's Memento",
+    "type": "Memento",
+    "location": "Display memento for the Bellhome Materium.",
+    "area": "Bellhart",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Hero's_Memento.png",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  },
+  {
+    "id": "ss_hunters_memento",
+    "name": "Hunter's Memento",
+    "type": "Memento",
+    "location": "Display memento for completing Hunter's Journal goals.",
+    "area": "Bellhart",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Hunter's_Memento.png",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  },
+  {
+    "id": "ss_grey_memento",
+    "name": "Grey Memento",
+    "type": "Memento",
+    "location": "Display memento for the Bellhome Materium.",
+    "area": "Bellhart",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Grey_Memento.png",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  },
+  {
+    "id": "ss_surface_memento",
+    "name": "Surface Memento",
+    "type": "Memento",
+    "location": "Display memento for the Bellhome Materium.",
+    "area": "Bellhart",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Surface_Memento.png",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  },
+  {
+    "id": "ss_craw_memento",
+    "name": "Craw Memento",
+    "type": "Memento",
+    "location": "Display memento for the Bellhome Materium.",
+    "area": "Bellhart",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Craw_Memento.png",
+    "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
+  },
+  {
+    "id": "ss_reelers_memento",
+    "name": "Reeler's Memento (Sea of Sorrow)",
+    "type": "Memento · Sea of Sorrow",
+    "location": "Sea of Sorrow memento for display in the Bellhome Materium.",
+    "area": "Pharloom Bay",
+    "countsFor112": false,
+    "percent": 0,
+    "icon": "🥚",
+    "image": "assets/side-collectibles/Reeler's_Memento.png",
     "wiki": "https://hollowknight.wiki/w/Items_(Silksong)#Mementos"
   }
 ]
